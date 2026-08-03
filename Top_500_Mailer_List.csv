@@ -1,0 +1,501 @@
+CustomerID,Churn Probability (%),Risk Tier,City,Gender,Senior Citizen,Partner,Dependents,Contract,Monthly Charges,Tenure Months
+3489-HHPFY,84.7,Critical,Amboy,Female,No,Yes,No,Month-to-month,84.05,2
+6630-UJZMY,84.4,Critical,Palo Alto,Female,Yes,Yes,No,Month-to-month,83.25,4
+5150-ITWWB,83.9,Critical,Hamilton City,Male,Yes,No,No,Month-to-month,94.85,3
+4927-WWOOZ,83.6,Critical,Pacific Grove,Male,No,Yes,No,Month-to-month,91.45,2
+7668-XCFYV,82.2,Critical,Glendora,Female,Yes,Yes,No,Month-to-month,92.55,17
+7398-SKNQZ,82.2,Critical,Downey,Female,No,Yes,No,Month-to-month,94.9,3
+8161-QYMTT,82.1,Critical,Santa Maria,Male,No,No,No,Month-to-month,94.1,7
+0187-QSXOE,81.8,Critical,Fresno,Male,Yes,Yes,No,Month-to-month,89.0,7
+7225-CBZPL,81.7,Critical,Earlimart,Male,Yes,Yes,No,Month-to-month,94.8,17
+4912-PIGUY,81.2,Critical,Perris,Female,No,No,No,Month-to-month,84.6,1
+3096-GKWEB,81.0,Critical,Bakersfield,Male,No,Yes,No,Month-to-month,94.75,18
+2545-EBUPK,80.8,Critical,Los Angeles,Female,Yes,No,No,Month-to-month,84.05,2
+3452-GWUIN,80.6,Critical,Raisin City,Female,Yes,Yes,No,Month-to-month,94.95,19
+8622-ZLFKO,80.0,Critical,Fresno,Female,No,Yes,No,Month-to-month,90.75,6
+7577-SWIFR,80.0,Critical,Glendale,Male,No,No,No,Month-to-month,89.25,1
+9919-KNPOO,79.4,Critical,La Mirada,Female,No,Yes,No,Month-to-month,94.3,21
+8739-XNIKG,79.3,Critical,Bakersfield,Female,No,No,No,Month-to-month,84.0,5
+0365-BZUWY,79.2,Critical,San Juan Capistrano,Male,No,Yes,No,Month-to-month,102.55,17
+2077-MPJQO,79.1,Critical,Menlo Park,Male,Yes,Yes,No,Month-to-month,75.4,7
+9334-GWGOW,79.0,Critical,Mc Kittrick,Male,Yes,Yes,No,Month-to-month,74.85,7
+2371-JQHZZ,78.6,Critical,Bakersfield,Male,No,Yes,No,Month-to-month,93.0,24
+9957-YODKZ,78.5,Critical,Canby,Male,Yes,Yes,No,Month-to-month,80.8,6
+0021-IKXGC,78.4,Critical,San Marcos,Female,Yes,No,No,Month-to-month,72.1,1
+3320-VEOYC,78.4,Critical,Beverly Hills,Male,Yes,No,No,Month-to-month,95.6,14
+3318-NMQXL,78.2,Critical,El Monte,Male,No,No,No,Month-to-month,92.0,3
+6350-XFYGW,77.9,Critical,Ferndale,Male,Yes,No,No,Month-to-month,94.75,4
+4847-TAJYI,77.6,Critical,Chula Vista,Female,Yes,No,No,Month-to-month,89.35,6
+1452-VOQCH,77.4,Critical,Hinkley,Male,No,No,No,Month-to-month,75.1,1
+5935-FCCNB,77.2,Critical,Downey,Female,Yes,No,No,Month-to-month,94.2,17
+2215-ZAFGX,77.0,Critical,La Mesa,Male,No,No,No,Month-to-month,85.5,9
+4853-OITSN,76.9,Critical,Oakland,Male,No,Yes,No,Month-to-month,89.15,5
+9799-CAYJJ,76.9,Critical,West Hills,Female,Yes,Yes,No,Month-to-month,69.3,2
+4115-NZRKS,76.8,Critical,San Diego,Female,Yes,No,No,Month-to-month,89.15,7
+8775-ERLNB,76.8,Critical,Indio,Male,Yes,Yes,No,Month-to-month,74.3,1
+6969-MVBAI,76.2,Critical,Davis Creek,Female,Yes,No,No,Month-to-month,90.1,9
+4929-XIHVW,76.2,Critical,Los Angeles,Male,Yes,Yes,No,Month-to-month,95.5,2
+7363-QTBIW,76.1,Critical,Scotts Valley,Female,No,Yes,No,Month-to-month,79.75,9
+4298-OYIFC,76.1,Critical,Loyalton,Male,No,Yes,No,Month-to-month,103.45,15
+7321-VGNKU,76.0,Critical,Paskenta,Female,No,Yes,No,Month-to-month,70.35,2
+7439-DKZTW,76.0,Critical,Paicines,Male,No,No,No,Month-to-month,80.55,1
+3462-BJQQA,76.0,Critical,Belvedere Tiburon,Female,No,No,No,Month-to-month,89.75,6
+2880-FPNAE,76.0,Critical,Van Nuys,Male,Yes,Yes,No,Month-to-month,74.2,2
+4090-KPJIP,75.9,Critical,Anaheim,Female,No,No,No,Month-to-month,74.95,3
+1197-BVMVG,75.9,Critical,Friant,Female,Yes,No,No,Month-to-month,74.45,4
+6198-RTPMF,75.9,Critical,Oregon House,Female,No,Yes,No,Month-to-month,92.6,17
+4234-XTNEA,75.7,Critical,Irvine,Male,No,No,No,Month-to-month,79.95,2
+7044-YAACC,75.5,Critical,Napa,Male,Yes,Yes,No,Month-to-month,70.2,4
+4813-HQMGZ,75.5,Critical,Ducor,Female,No,Yes,No,Month-to-month,90.25,8
+5995-SNNEW,75.3,Critical,Whittier,Male,Yes,Yes,No,Month-to-month,104.45,23
+0168-XZKBB,75.3,Critical,Boron,Female,No,Yes,No,Month-to-month,86.85,19
+4060-LDNLU,75.3,Critical,Diamond Bar,Male,No,No,No,Month-to-month,96.2,7
+7994-UYIVZ,75.2,Critical,Miramonte,Male,No,Yes,No,Month-to-month,85.65,8
+4749-OJKQU,75.2,Critical,San Jose,Female,No,No,No,Month-to-month,75.65,4
+4123-DVHPH,75.1,Critical,Orinda,Male,No,Yes,No,Month-to-month,88.05,9
+1173-XZPYF,74.9,Critical,Torrance,Female,No,No,No,Month-to-month,89.2,11
+2799-ARNLO,74.8,Critical,Bonsall,Female,Yes,Yes,No,Month-to-month,69.35,5
+9094-AZPHK,74.7,Critical,San Bernardino,Female,No,No,No,Month-to-month,100.15,15
+8107-KNCIM,74.7,Critical,San Francisco,Male,Yes,Yes,No,Month-to-month,75.1,14
+8087-LGYHQ,74.6,Critical,Crestline,Male,No,No,No,Month-to-month,94.05,9
+0018-NYROU,74.6,Critical,Antelope,Female,No,Yes,No,Month-to-month,68.95,5
+6357-JJPQT,74.5,Critical,San Gabriel,Female,No,No,No,Month-to-month,80.5,3
+2789-HQBOU,74.5,Critical,Bakersfield,Male,No,No,No,Month-to-month,80.35,3
+6583-KQJLK,74.4,Critical,Twin Bridges,Female,Yes,Yes,No,Month-to-month,94.65,15
+2985-FMWYF,74.4,Critical,Myers Flat,Female,No,No,No,Month-to-month,93.5,23
+5382-SOYZL,74.3,Critical,Concord,Male,No,No,No,Month-to-month,95.1,22
+7858-GTZSP,74.3,Critical,San Lucas,Female,No,No,No,Month-to-month,86.55,12
+5348-CAGXB,74.2,Critical,Irvine,Male,No,No,No,Month-to-month,89.55,12
+2876-GZYZC,74.1,Critical,Cerritos,Female,No,No,No,Month-to-month,85.95,13
+3422-GALYP,74.1,Critical,Phillipsville,Male,No,No,No,Month-to-month,79.45,2
+6229-LSCKB,73.7,Critical,Encino,Male,Yes,No,No,Month-to-month,79.7,6
+2235-DWLJU,73.6,Critical,Thousand Palms,Female,Yes,No,No,Month-to-month,44.4,6
+0840-DFEZH,73.4,Critical,Los Angeles,Female,No,No,No,Month-to-month,75.35,7
+9360-OMDZZ,73.4,Critical,Herald,Male,No,No,No,Month-to-month,94.1,24
+8541-QVFKM,73.3,Critical,Long Beach,Female,No,No,No,Month-to-month,73.5,8
+3317-VLGQT,73.3,Critical,Wallace,Female,No,Yes,No,Month-to-month,78.1,14
+3338-CVVEH,73.2,Critical,Chula Vista,Male,No,No,No,Month-to-month,94.55,12
+0480-BIXDE,73.1,Critical,Beale Afb,Female,No,Yes,No,Month-to-month,96.8,19
+6507-ZJSUR,73.1,Critical,Albion,Male,Yes,Yes,No,Month-to-month,90.45,23
+6860-YRJZP,73.0,Critical,Sacramento,Male,Yes,No,No,Month-to-month,74.05,9
+3427-GGZZI,73.0,Critical,Midpines,Female,No,Yes,No,Month-to-month,89.1,19
+6734-GMPVK,73.0,Critical,Santa Maria,Male,No,No,No,Month-to-month,105.3,5
+4301-VVZKA,72.9,Critical,San Francisco,Male,No,Yes,No,Month-to-month,75.4,16
+3030-YDNRM,72.9,Critical,Pasadena,Male,No,No,No,Month-to-month,74.85,8
+1628-BIZYP,72.8,Critical,Brentwood,Male,No,No,No,Month-to-month,85.0,1
+1393-IMKZG,72.6,Critical,Fullerton,Female,No,No,No,Month-to-month,95.85,1
+1960-UYCNN,72.5,Critical,Julian,Male,No,No,No,Month-to-month,95.25,10
+3199-XGZCY,72.5,Critical,Granada Hills,Female,No,No,No,Month-to-month,75.25,8
+7402-EYFXX,72.3,Critical,Salyer,Male,Yes,No,No,Month-to-month,93.6,26
+5956-YHHRX,72.3,Critical,Pilot Hill,Male,Yes,No,No,Month-to-month,104.35,21
+7392-YYPYJ,72.3,Critical,Santa Ana,Male,No,No,No,Month-to-month,100.65,22
+3295-YVUSR,72.2,Critical,Glendale,Male,Yes,No,No,Month-to-month,72.6,2
+7354-OIJLX,72.2,Critical,Inglewood,Male,No,No,No,Month-to-month,75.85,9
+9903-LYSAB,72.2,Critical,Studio City,Male,No,Yes,No,Month-to-month,73.15,18
+9603-OAIHC,72.1,Critical,Palmdale,Male,Yes,No,No,Month-to-month,70.05,1
+5429-LWCMV,72.0,Critical,Gardena,Female,No,No,No,Month-to-month,89.15,12
+5928-QLDHB,71.9,Critical,San Fernando,Male,No,No,No,Month-to-month,76.25,9
+6986-IXNDM,71.9,Critical,Three Rivers,Male,No,No,No,Month-to-month,92.9,14
+9605-WGJVW,71.8,Critical,Stockton,Female,Yes,No,No,Month-to-month,70.2,1
+9402-ORRAH,71.8,Critical,La Canada Flintridge,Female,Yes,No,No,Month-to-month,91.5,15
+2123-AGEEN,71.8,Critical,Millbrae,Female,Yes,No,No,Month-to-month,84.35,7
+6116-RFVHN,71.8,Critical,Roseville,Female,No,Yes,No,Month-to-month,100.45,34
+5542-TBBWB,71.7,Critical,Lakeport,Male,No,No,No,Month-to-month,69.9,1
+9290-SHCMB,71.7,Critical,Brownsville,Female,Yes,No,No,Month-to-month,96.85,13
+7465-ZZRVX,71.6,Critical,Ceres,Male,No,No,No,Month-to-month,70.35,1
+4559-UWIHT,71.6,Critical,Atascadero,Male,No,Yes,No,Month-to-month,82.65,14
+3878-AVSOQ,71.5,Critical,La Jolla,Female,Yes,No,No,Month-to-month,71.25,1
+0396-YCHWO,71.5,Critical,Sacramento,Male,No,Yes,No,Month-to-month,95.4,36
+6851-WEFYX,71.4,Critical,Descanso,Male,Yes,Yes,No,Month-to-month,100.8,35
+1640-PLFMP,71.4,Critical,Los Angeles,Female,No,No,No,Month-to-month,70.25,1
+1219-NNDDO,71.3,Critical,Los Angeles,Female,No,No,No,Month-to-month,76.85,9
+4815-GBTCD,71.2,Critical,Wishon,Female,No,Yes,No,Month-to-month,25.15,4
+2688-BHGOG,71.1,Critical,Olancha,Male,Yes,No,No,Month-to-month,79.55,9
+2897-DOVND,71.1,Critical,Winterhaven,Male,No,No,No,Month-to-month,69.8,2
+8875-AKBYH,71.1,Critical,Mineral,Male,Yes,No,No,Month-to-month,84.35,20
+3841-CONLJ,71.1,Critical,Morro Bay,Female,No,Yes,No,Month-to-month,35.0,1
+7590-VHVEG,71.0,Critical,Los Angeles,Female,No,Yes,No,Month-to-month,29.85,1
+4445-ZJNMU,70.9,Critical,Manhattan Beach,Male,No,No,No,Month-to-month,99.3,9
+7206-PQBBZ,70.9,Critical,Fontana,Male,Yes,Yes,No,Month-to-month,70.2,11
+9717-QEBGU,70.9,Critical,Leggett,Male,No,No,No,Month-to-month,70.3,2
+6215-NQCPY,70.9,Critical,Yreka,Male,No,No,No,Month-to-month,99.7,15
+8242-SOQUO,70.9,Critical,Oakland,Female,Yes,No,No,Month-to-month,84.7,5
+4482-EWFMI,70.8,Critical,Arcadia,Female,No,No,No,Month-to-month,69.7,2
+4132-KALRO,70.8,Critical,Davis Creek,Female,No,No,No,Month-to-month,100.85,4
+0928-JMXNP,70.8,Critical,Los Molinos,Male,Yes,Yes,No,Month-to-month,29.9,4
+9121-PHQSR,70.7,Critical,Stratford,Male,Yes,Yes,No,Month-to-month,85.05,16
+6856-RAURS,70.7,Critical,Rio Oso,Female,No,No,No,Month-to-month,74.9,2
+7394-LWLYN,70.6,Critical,Oakland,Female,No,No,No,Month-to-month,70.15,2
+1200-TUZHR,70.5,Critical,Posey,Female,Yes,No,No,Month-to-month,85.2,8
+4395-PZMSN,70.4,Critical,San Gregorio,Male,Yes,No,No,Month-to-month,85.55,5
+5937-EORGB,70.2,Critical,Five Points,Male,Yes,Yes,No,Month-to-month,96.5,15
+5288-AHOUP,70.1,Critical,Palm Desert,Male,Yes,No,No,Month-to-month,78.5,11
+4521-YEEHE,70.1,Critical,Anaheim,Female,No,Yes,No,Month-to-month,88.85,18
+9633-XQABV,70.0,Critical,Los Banos,Female,No,No,No,Month-to-month,70.25,3
+7245-NIIWQ,70.0,Critical,Fellows,Female,No,No,No,Month-to-month,69.85,3
+5119-NZPTV,69.9,Critical,Sacramento,Male,Yes,Yes,No,Month-to-month,70.1,2
+6077-BDPXA,69.8,Critical,Merced,Female,No,No,No,Month-to-month,70.15,3
+0644-OQMDK,69.8,Critical,Merced,Male,Yes,No,No,Month-to-month,70.65,4
+5117-IFGPS,69.7,Critical,Tahoe City,Male,Yes,Yes,No,Month-to-month,84.3,29
+4633-MKHYU,69.6,Critical,San Diego,Female,No,No,No,Month-to-month,88.4,9
+2665-NPTGL,69.5,Critical,Sheep Ranch,Female,Yes,Yes,No,Month-to-month,98.1,26
+8313-NDOIA,69.5,Critical,Green Valley Lake,Female,No,No,No,Month-to-month,104.15,24
+3292-PBZEJ,69.4,Critical,Greenview,Male,Yes,No,No,Month-to-month,111.4,11
+7823-JSOAG,69.3,Critical,Sonoma,Male,No,No,No,Month-to-month,74.5,3
+1078-TDCRN,69.2,Critical,Agoura Hills,Female,Yes,Yes,No,Month-to-month,30.75,3
+5628-FCGYG,69.1,Critical,Riverside,Male,No,No,No,Month-to-month,84.1,21
+2439-LYPMQ,68.8,Critical,Milford,Male,Yes,Yes,No,Month-to-month,102.6,38
+2984-AFWNC,68.7,Critical,Rough And Ready,Female,No,No,No,Month-to-month,95.4,3
+5701-YVSVF,68.7,Critical,Fallbrook,Female,Yes,Yes,No,Month-to-month,82.9,11
+3370-HXOPH,68.7,Critical,Mountain View,Female,No,No,No,Month-to-month,76.1,3
+7365-BVCJH,68.6,Critical,Trinity Center,Male,No,No,No,Month-to-month,24.4,1
+2254-DLXRI,68.5,Critical,Burbank,Female,No,No,No,Month-to-month,79.15,1
+5216-WASFJ,68.4,Critical,Challenge,Female,Yes,Yes,No,Month-to-month,84.85,31
+3453-RTHJQ,68.4,Critical,San Bernardino,Male,No,No,No,Month-to-month,69.1,6
+4884-ZTHVF,68.3,Critical,Santa Cruz,Female,Yes,No,No,Month-to-month,87.1,8
+1508-DFXCU,68.2,Critical,Riverside,Male,No,No,No,Month-to-month,81.45,12
+0722-SVSFK,67.9,Critical,Half Moon Bay,Female,No,No,No,Month-to-month,100.4,7
+8873-GLDMH,67.9,Critical,Courtland,Female,No,No,No,Month-to-month,73.85,6
+3496-LFSZU,67.8,Critical,Anaheim,Male,No,Yes,No,Month-to-month,70.5,4
+2905-KFQUV,67.8,Critical,Moss Beach,Female,No,Yes,No,Month-to-month,70.4,2
+4770-UEZOX,67.8,Critical,Whitethorn,Male,No,No,No,Month-to-month,74.75,2
+4566-NECEV,67.5,Critical,Palos Verdes Peninsula,Male,No,No,No,Month-to-month,96.55,5
+1028-FFNJK,67.5,Critical,Burbank,Male,Yes,Yes,No,Month-to-month,101.5,30
+3904-UKFRE,67.5,Critical,Stockton,Male,No,No,No,Month-to-month,80.1,4
+3951-NJCVI,67.5,Critical,Cathedral City,Female,Yes,Yes,No,Month-to-month,95.05,42
+1251-STYSZ,67.5,Critical,Glenhaven,Female,Yes,No,No,Month-to-month,80.25,4
+4291-SHSBH,67.5,Critical,Modesto,Male,No,No,No,Month-to-month,69.55,7
+6198-ZFIOJ,67.3,Critical,Willits,Female,No,No,No,Month-to-month,75.6,5
+9696-RMYBA,67.3,Critical,Los Angeles,Male,No,No,No,Month-to-month,80.1,5
+2754-SDJRD,67.2,Critical,Somis,Female,Yes,No,No,Month-to-month,100.15,8
+2809-ZMYOQ,67.2,Critical,Camptonville,Female,No,No,No,Month-to-month,101.35,32
+0793-TWELN,67.1,Critical,Los Angeles,Female,No,No,No,Month-to-month,80.15,4
+6705-LXORM,67.1,Critical,Perris,Female,Yes,Yes,No,Month-to-month,70.05,5
+9279-CJEOJ,67.1,Critical,Anaheim,Female,Yes,No,No,Month-to-month,95.4,21
+0928-XUTSN,67.1,Critical,Brawley,Female,No,No,No,Month-to-month,80.5,13
+1104-TNLZA,67.1,Critical,Klamath River,Male,Yes,Yes,No,Month-to-month,105.8,28
+1016-DJTSV,67.1,Critical,Santee,Male,Yes,No,No,Month-to-month,69.7,8
+3629-ZNKXA,66.9,Critical,Seiad Valley,Male,Yes,No,No,Month-to-month,101.8,17
+5760-IFJOZ,66.7,Critical,Richgrove,Male,No,No,No,Month-to-month,107.95,3
+6435-SRWBJ,66.7,Critical,Los Angeles,Female,No,No,No,Month-to-month,82.75,5
+6267-DCFFZ,66.6,Critical,Madeline,Female,Yes,Yes,No,Month-to-month,90.05,30
+3420-YJLQT,66.5,Critical,Alturas,Female,No,No,No,Month-to-month,79.55,2
+2081-VEYEH,66.4,Critical,Compton,Male,No,No,No,Month-to-month,107.95,3
+6030-REHUX,66.4,Critical,Fountain Valley,Female,Yes,Yes,No,Month-to-month,110.85,28
+2107-FBPTK,66.3,Critical,Ramona,Female,Yes,No,No,Month-to-month,104.1,30
+8648-PFRMP,66.3,Critical,Ferndale,Female,Yes,No,No,Month-to-month,46.35,14
+1226-IENZN,66.1,Critical,Los Angeles,Male,Yes,No,No,Month-to-month,78.75,16
+2504-DSHIH,65.9,Critical,Thousand Oaks,Male,Yes,Yes,No,Month-to-month,86.8,23
+0848-ZGQIJ,65.9,Critical,Saratoga,Female,No,Yes,No,Month-to-month,94.65,16
+2674-MIAHT,65.9,Critical,Blocksburg,Female,No,No,No,Month-to-month,80.3,4
+1475-VWVDO,65.8,Critical,Dos Palos,Male,No,No,No,Month-to-month,74.9,7
+6918-UMQCG,65.8,Critical,Orange,Female,No,No,No,Month-to-month,80.2,5
+4647-MUZON,65.7,Critical,Port Hueneme,Female,No,Yes,No,Month-to-month,95.95,18
+7801-KICAO,65.6,Critical,Pasadena,Female,No,No,No,Month-to-month,74.15,18
+5399-ZIMKF,65.6,Critical,San Simeon,Male,No,No,No,Month-to-month,74.65,5
+8325-QRPZR,65.6,Critical,Benicia,Female,No,No,No,Month-to-month,75.15,7
+1754-GKYPY,65.6,Critical,Carson,Male,Yes,Yes,No,Month-to-month,89.75,22
+0749-IRGQE,65.5,Critical,Buena Park,Female,Yes,Yes,No,Month-to-month,45.3,13
+1751-NCDLI,65.4,Critical,Castroville,Male,Yes,Yes,No,Month-to-month,98.85,46
+3411-WLRSQ,65.4,Critical,Los Angeles,Female,Yes,Yes,No,Month-to-month,74.6,3
+6242-MBHPK,65.4,Critical,Hathaway Pines,Female,Yes,Yes,No,Month-to-month,95.1,23
+6407-UTSLV,65.3,Critical,Compton,Female,Yes,No,No,Month-to-month,83.8,2
+0432-CAJZV,65.2,Critical,Onyx,Male,No,No,No,Month-to-month,90.7,3
+2969-QWUBZ,65.2,Critical,Los Altos,Female,No,No,No,Month-to-month,51.4,2
+8270-RKSAP,65.2,Critical,Anaheim,Male,No,No,No,Month-to-month,70.5,9
+7517-LDMPS,65.1,Critical,Modesto,Female,No,No,No,Month-to-month,84.6,12
+8309-IEYJD,65.1,Critical,Indian Wells,Female,Yes,No,No,Month-to-month,70.6,1
+5044-LRQAQ,65.1,Critical,Ladera Ranch,Female,No,Yes,No,Month-to-month,69.2,7
+6339-YPSAH,65.0,Critical,Tehama,Male,No,No,No,Month-to-month,73.8,9
+0411-EZJZE,65.0,Critical,Stockton,Female,No,No,No,Month-to-month,60.25,3
+0674-DGMAQ,64.9,Critical,Elk,Male,Yes,Yes,No,Month-to-month,93.5,32
+9617-INGJY,64.9,Critical,Manhattan Beach,Male,No,No,No,Month-to-month,70.6,1
+7176-WIONM,64.9,Critical,Bishop,Female,No,Yes,No,Month-to-month,49.85,12
+0899-LIIBW,64.8,Critical,Forks Of Salmon,Male,No,Yes,No,Month-to-month,100.85,34
+5339-PXDVH,64.7,Critical,Clipper Mills,Male,No,No,No,Month-to-month,90.65,4
+8266-VBFQL,64.7,Critical,Jamul,Male,No,No,No,Month-to-month,90.4,4
+2038-OEQZH,64.6,Critical,Menifee,Male,No,No,No,Month-to-month,86.05,4
+5032-MIYKT,64.6,Critical,Weott,Female,No,No,No,Month-to-month,70.7,1
+5652-MSDEY,64.5,Critical,Sutter Creek,Female,No,No,No,Month-to-month,75.75,10
+9572-WUKSB,64.5,Critical,South Pasadena,Male,No,Yes,No,Month-to-month,29.9,3
+8709-KRDVL,64.4,Critical,Scott Bar,Female,No,No,No,Month-to-month,100.0,33
+7315-WYOAW,64.4,Critical,Santa Monica,Male,No,No,No,Month-to-month,100.75,13
+1666-JXLKU,64.3,Critical,Shingle Springs,Female,No,No,No,Month-to-month,100.05,37
+8714-CTZJW,64.2,Critical,Pilot Hill,Female,No,No,No,Month-to-month,82.85,4
+9494-MRNYX,64.0,Critical,Meadow Valley,Male,No,No,No,Month-to-month,75.05,10
+0225-ZORZP,64.0,Critical,Groveland,Male,No,No,No,Month-to-month,84.3,3
+7422-WNBTY,63.9,Critical,Green Valley Lake,Male,No,Yes,No,Month-to-month,93.35,33
+9741-YLNTD,63.9,Critical,Greenfield,Male,No,No,No,Month-to-month,87.95,6
+0420-HLGXF,63.8,Critical,Visalia,Female,Yes,No,No,Month-to-month,99.75,39
+0491-KAPQG,63.7,Critical,Pine Valley,Male,No,No,No,Month-to-month,73.7,21
+2262-SLNVK,63.6,Critical,Birds Landing,Female,No,No,No,Month-to-month,70.1,1
+4716-HHKQH,63.6,Critical,Pomona,Male,Yes,Yes,No,Month-to-month,107.05,20
+4983-CCWMC,63.6,Critical,Creston,Male,No,No,No,Month-to-month,69.6,3
+4299-SIMNS,63.6,Critical,Temple City,Male,No,No,No,Month-to-month,81.15,9
+5405-ZMYXQ,63.6,Critical,Los Angeles,Female,No,No,No,Month-to-month,74.6,8
+2135-DQWAQ,63.6,Critical,Santa Barbara,Female,No,No,No,Month-to-month,85.3,5
+3003-CMDUU,63.6,Critical,Santa Paula,Female,No,Yes,No,Month-to-month,95.15,25
+0434-CSFON,63.5,Critical,Los Angeles,Female,No,Yes,No,Month-to-month,100.5,47
+1766-GKNMI,63.5,Critical,Bakersfield,Male,No,No,No,Month-to-month,84.9,29
+4029-HPFVY,63.4,Critical,San Francisco,Male,No,No,No,Month-to-month,70.3,3
+4583-PARNH,63.3,Critical,Kerman,Male,Yes,Yes,No,Month-to-month,91.55,16
+5119-KEPFY,63.2,Critical,San Jose,Male,No,Yes,No,Month-to-month,95.0,36
+5091-HFAZW,63.2,Critical,Santa Fe Springs,Female,No,No,No,Month-to-month,91.15,2
+8035-PWSEV,63.1,Critical,Hayward,Female,No,No,No,Month-to-month,89.25,6
+6496-JDSSB,63.1,Critical,Oak Park,Female,No,No,No,Month-to-month,80.0,8
+3384-CTMSF,63.1,Critical,Lincoln,Male,No,Yes,No,Month-to-month,104.1,47
+1636-NTNCO,63.0,Critical,Valley Village,Male,Yes,No,No,Month-to-month,50.95,4
+5233-AOZUF,63.0,Critical,Palm Springs,Female,No,Yes,No,Month-to-month,74.95,29
+5879-SESNB,63.0,Critical,Moraga,Female,No,No,No,Month-to-month,75.25,11
+7853-OETYL,62.8,Critical,West Covina,Female,No,Yes,No,Month-to-month,29.05,4
+9208-OLGAQ,62.7,Critical,Berkeley,Female,Yes,No,No,Month-to-month,84.95,18
+5442-BHQNG,62.7,Critical,Brooks,Female,No,No,No,Month-to-month,70.35,2
+1932-UEDCX,62.6,Critical,Manchester,Male,Yes,Yes,No,Month-to-month,100.6,33
+0196-JTUQI,62.6,Critical,Clarksburg,Female,No,No,No,Month-to-month,75.2,9
+2761-XECQW,62.4,Critical,Glenhaven,Male,Yes,Yes,No,Month-to-month,43.35,8
+4059-IIEBK,62.4,Critical,Ojai,Female,No,No,No,Month-to-month,78.55,7
+4612-SSVHJ,62.4,Critical,Yermo,Female,Yes,No,No,Month-to-month,81.45,20
+3597-MVHJT,62.4,Critical,Brawley,Female,No,No,No,Month-to-month,95.6,27
+3312-UUMZW,62.4,Critical,San Jose,Male,No,Yes,No,Month-to-month,98.85,32
+9506-UXUSK,62.4,Critical,San Jose,Male,No,No,No,Month-to-month,70.15,13
+0258-NOKBL,62.2,Critical,Fortuna,Male,No,No,No,Month-to-month,90.4,3
+6833-JMZYP,62.2,Critical,Hesperia,Female,No,No,No,Month-to-month,94.0,15
+7714-YXSMB,62.2,Critical,Irvine,Female,No,No,No,Month-to-month,100.5,26
+4686-UXDML,62.2,Critical,Cutler,Female,No,No,No,Month-to-month,99.85,21
+3223-DWFIO,62.2,Critical,Forks Of Salmon,Male,Yes,No,No,Month-to-month,69.35,4
+3050-GBUSH,62.1,Critical,Burlingame,Female,No,No,No,Month-to-month,34.8,3
+0147-ESWWR,62.1,Critical,Atascadero,Female,Yes,Yes,No,Month-to-month,101.25,39
+4536-PLEQY,62.1,Critical,Los Angeles,Male,No,Yes,No,Month-to-month,85.05,12
+0447-RXSGD,62.1,Critical,Monterey,Male,No,No,No,Month-to-month,99.65,24
+8132-YPVBX,62.0,Critical,Salinas,Female,No,No,No,Month-to-month,85.95,6
+5043-TRZWM,62.0,Critical,Los Angeles,Female,No,No,No,Month-to-month,75.55,1
+0139-IVFJG,62.0,Critical,Inyokern,Female,No,Yes,No,Month-to-month,90.35,2
+2800-VEQXM,62.0,Critical,Lebec,Female,No,No,No,Month-to-month,74.75,3
+3420-ZDBMA,61.9,Critical,Brea,Male,Yes,No,No,Month-to-month,71.45,5
+3211-AAPKX,61.8,Critical,Woodland,Male,No,No,No,Month-to-month,98.55,20
+3748-FVMZZ,61.8,Critical,Oakland,Male,No,No,No,Month-to-month,40.05,4
+3365-SAIGS,61.8,Critical,Rancho Santa Fe,Female,No,No,No,Month-to-month,83.55,17
+2740-TVLFN,61.7,Critical,Manteca,Male,No,No,No,Month-to-month,50.15,1
+8224-DWCKX,61.6,Critical,Burlingame,Male,Yes,No,No,Month-to-month,73.3,12
+9133-AYJZG,61.6,Critical,Mill Valley,Female,No,No,No,Month-to-month,98.7,23
+4854-CIDCF,61.5,Critical,Los Angeles,Female,Yes,No,No,Month-to-month,73.85,3
+0248-IPDFW,61.4,Critical,Lake Elsinore,Female,No,No,No,Month-to-month,50.1,1
+5989-PGKJB,61.4,Critical,San Diego,Female,No,No,No,Month-to-month,86.25,16
+8104-OSKWT,61.4,Critical,Anaheim,Female,No,No,No,Month-to-month,79.8,12
+4450-DLLMH,61.3,Critical,Avalon,Male,No,No,No,Month-to-month,71.3,2
+8404-GFGCZ,61.2,Critical,Millville,Male,No,Yes,No,Month-to-month,65.6,4
+4367-NHWMM,61.2,Critical,Corte Madera,Female,No,No,No,Month-to-month,24.9,1
+2325-NBPZG,61.2,Critical,Novato,Female,No,No,No,Month-to-month,74.55,3
+9050-IKDZA,61.2,Critical,Clovis,Female,Yes,No,No,Month-to-month,81.5,2
+7284-BUYEC,61.1,Critical,Tulelake,Female,No,No,No,Month-to-month,50.95,5
+7537-RBWEA,61.1,Critical,Petrolia,Female,No,No,No,Month-to-month,25.15,1
+7318-EIVKO,61.1,Critical,Shandon,Male,No,No,No,Month-to-month,59.25,8
+8356-WUAOJ,61.0,Critical,Glendale,Female,No,Yes,No,Month-to-month,45.0,1
+5453-AXEPF,60.9,Critical,San Jose,Male,No,Yes,No,Month-to-month,80.5,17
+8903-WMRNW,60.6,Critical,Durham,Female,No,Yes,No,Month-to-month,101.75,15
+7379-FNIUJ,60.5,Critical,Olympic Valley,Male,No,No,No,Month-to-month,100.2,2
+0921-OHLVP,60.5,Critical,Paradise,Male,No,No,No,Month-to-month,83.05,22
+9773-PEQBZ,60.5,Critical,Lake Elsinore,Male,No,No,No,Month-to-month,79.85,10
+4998-IKFSE,60.5,Critical,Phelan,Female,No,No,No,Month-to-month,100.45,30
+9840-EFJQB,60.3,Critical,Sylmar,Female,No,No,No,Month-to-month,74.35,1
+2187-PKZAY,60.3,Critical,Stevinson,Male,No,No,No,Month-to-month,79.95,12
+1302-UHBDD,60.2,Critical,Ladera Ranch,Male,Yes,No,No,Month-to-month,89.95,20
+5271-DBYSJ,60.2,Critical,Berkeley,Male,Yes,No,No,Month-to-month,79.15,11
+0620-DLSLK,60.1,Critical,Pasadena,Female,No,No,No,Month-to-month,81.9,13
+0682-USIXD,60.1,Critical,Diamond Bar,Female,No,Yes,No,Month-to-month,86.05,21
+8617-ENBDS,60.1,Critical,Helendale,Male,No,No,No,Month-to-month,73.6,3
+5606-AMZBO,60.1,Critical,Rosamond,Female,No,Yes,No,Month-to-month,78.15,10
+5857-TYBCJ,60.1,Critical,Dixon,Male,Yes,Yes,No,Month-to-month,89.2,44
+9588-OZDMQ,60.0,Critical,Tollhouse,Female,No,Yes,No,Month-to-month,45.0,2
+6923-JHPMP,60.0,Critical,Templeton,Female,No,No,No,Month-to-month,80.45,2
+9167-APMXZ,60.0,High,Long Beach,Female,No,No,No,Month-to-month,84.15,22
+5692-ICXLW,60.0,High,Escondido,Male,Yes,No,No,Month-to-month,90.7,31
+2041-JIJCI,59.9,High,Wendel,Female,No,No,No,Month-to-month,64.0,5
+0674-EYYZV,59.9,High,Los Angeles,Female,No,No,No,Month-to-month,54.65,1
+0958-YHXGP,59.9,High,Oakland,Female,No,No,No,Month-to-month,69.9,7
+4195-NZGTA,59.9,High,Valencia,Female,No,No,No,Month-to-month,25.25,1
+1335-NTIUC,59.8,High,Pacoima,Male,No,No,No,Month-to-month,24.95,9
+4741-WWJQZ,59.8,High,Forestville,Female,No,Yes,No,Month-to-month,80.15,2
+1100-DDVRV,59.8,High,Twain Harte,Male,No,Yes,No,Month-to-month,49.8,17
+7924-GJZFI,59.7,High,Jackson,Female,Yes,Yes,No,Month-to-month,69.3,25
+0315-LVCRK,59.7,High,El Dorado Hills,Male,No,No,No,Month-to-month,84.8,11
+2959-FENLU,59.6,High,Los Gatos,Female,No,No,No,Month-to-month,85.3,9
+2080-GKCWQ,59.6,High,San Pablo,Male,No,No,No,Month-to-month,74.95,2
+3703-KBKZP,59.5,High,Standish,Male,Yes,No,No,Month-to-month,74.45,16
+3771-PZOBW,59.5,High,Solvang,Male,No,No,No,Month-to-month,90.7,20
+9885-AIBVB,59.4,High,Newcastle,Male,No,Yes,No,Month-to-month,85.8,29
+5501-TVMGM,59.4,High,Canby,Male,No,No,No,Month-to-month,55.25,1
+1658-TJVOA,59.4,High,Cazadero,Female,Yes,No,No,Month-to-month,74.1,6
+2203-GHNWN,59.3,High,Julian,Female,No,Yes,No,Month-to-month,79.65,24
+7718-RXDGG,59.3,High,Newcastle,Male,No,Yes,No,Month-to-month,68.6,15
+1746-TGTWV,59.3,High,Whittier,Male,No,Yes,No,Month-to-month,75.35,1
+1194-HVAIF,59.3,High,Capistrano Beach,Female,No,Yes,No,Month-to-month,95.0,27
+5666-CYCYZ,59.2,High,Montebello,Female,No,No,No,Month-to-month,89.55,24
+3196-NVXLZ,59.2,High,Orange Cove,Female,No,No,No,Month-to-month,84.6,25
+6175-IRFIT,59.2,High,Bangor,Male,No,No,No,Month-to-month,78.75,5
+3518-PZXZQ,59.1,High,Castroville,Female,No,Yes,No,Month-to-month,55.3,1
+0581-BXBUB,59.1,High,Penn Valley,Female,Yes,No,No,Month-to-month,72.75,4
+4236-UJPWO,59.1,High,Alviso,Female,No,No,No,Month-to-month,24.5,2
+7278-CKDNC,59.0,High,Fresno,Male,Yes,No,No,Month-to-month,80.5,24
+9822-OAOVB,59.0,High,Santa Maria,Female,No,No,No,Month-to-month,55.45,1
+7426-RHZGU,59.0,High,Oakland,Male,No,No,No,Month-to-month,95.9,9
+8695-ARGXZ,59.0,High,Fresno,Male,Yes,Yes,No,Month-to-month,75.55,34
+7952-OBOYL,58.9,High,Upland,Male,No,No,No,Month-to-month,89.85,3
+8160-HOWOX,58.8,High,San Bernardino,Female,No,No,No,Month-to-month,66.85,7
+5599-HVLTW,58.7,High,Oakland,Female,Yes,No,No,Month-to-month,80.35,14
+9432-VOFYX,58.7,High,Delano,Male,No,No,No,Month-to-month,70.8,17
+6260-ONULR,58.6,High,Middletown,Male,No,No,No,Month-to-month,62.8,1
+2373-NTKOD,58.6,High,Rancho Cordova,Male,No,No,No,Month-to-month,66.25,8
+1212-GLHMD,58.6,High,San Joaquin,Male,No,No,No,Month-to-month,86.05,3
+6103-BOCOU,58.4,High,San Francisco,Female,No,No,No,Month-to-month,80.7,26
+5899-OUVKV,58.4,High,Sacramento,Male,No,No,No,Month-to-month,94.5,31
+2080-CAZNM,58.3,High,Burbank,Female,Yes,No,No,Month-to-month,104.4,41
+5605-IYGFG,58.3,High,Thousand Palms,Female,No,No,No,Month-to-month,69.85,7
+4137-BTIKL,58.2,High,Daggett,Male,No,No,No,Month-to-month,90.75,2
+6704-UTUKK,58.2,High,Exeter,Male,No,Yes,No,Month-to-month,45.9,29
+3588-WSTTJ,58.2,High,Los Angeles,Female,Yes,No,No,Month-to-month,99.05,35
+5482-VXSXJ,58.2,High,Tehama,Male,No,No,No,Month-to-month,93.2,22
+5439-WIKXB,58.1,High,Newhall,Male,Yes,Yes,No,Month-to-month,94.55,41
+0988-JRWWP,58.1,High,Wilseyville,Female,No,No,No,Month-to-month,54.2,3
+9743-DQKQW,58.1,High,Escalon,Male,No,No,No,Month-to-month,25.1,3
+9355-NPPFS,57.9,High,Fremont,Female,Yes,No,No,Month-to-month,78.8,26
+5960-MVTUK,57.9,High,Grenada,Male,No,No,No,Month-to-month,29.75,3
+4581-LNWUM,57.9,High,San Pablo,Female,No,No,No,Month-to-month,49.15,13
+9365-SRSZE,57.8,High,Los Angeles,Male,Yes,Yes,No,Month-to-month,70.55,27
+9638-JIQYA,57.8,High,Ballico,Male,No,No,No,Month-to-month,24.9,2
+5022-KVDQT,57.7,High,Woodland Hills,Male,No,No,No,Month-to-month,81.3,27
+8212-CRQXP,57.6,High,Alviso,Female,No,Yes,No,Month-to-month,80.0,22
+8630-FJLIB,57.6,High,San Jose,Female,No,No,No,Month-to-month,69.8,18
+6542-LWGXJ,57.6,High,Pixley,Male,No,Yes,No,Month-to-month,25.0,3
+7978-DKUQH,57.5,High,Lake Elsinore,Female,No,Yes,No,Month-to-month,74.6,25
+9921-QFQUL,57.4,High,Garden Valley,Female,No,Yes,No,Month-to-month,90.15,23
+8990-ZXLSU,57.4,High,Sun City,Female,No,No,No,Month-to-month,69.05,9
+4690-PKDQG,57.4,High,San Diego,Female,Yes,Yes,No,Month-to-month,95.55,42
+0428-IKYCP,57.4,High,Sonora,Male,No,Yes,No,Month-to-month,87.0,22
+5183-SNMJQ,57.3,High,Frazier Park,Male,No,No,No,Month-to-month,95.1,10
+1769-GRUIK,57.2,High,Gridley,Female,No,No,No,Month-to-month,71.1,18
+9796-BPKIW,57.2,High,Redwood City,Male,Yes,No,No,Month-to-month,69.95,8
+8849-AYPTR,57.1,High,Sacramento,Male,No,Yes,No,Month-to-month,91.25,33
+6243-OZGFH,57.1,High,Vista,Female,No,No,No,Month-to-month,44.95,23
+4183-MYFRB,57.0,High,Los Angeles,Female,No,No,No,Month-to-month,90.05,21
+2603-HVKCG,57.0,High,Meridian,Male,No,No,No,Month-to-month,101.4,31
+2582-FFFZR,57.0,High,Vallejo,Female,No,No,No,Month-to-month,50.6,22
+9129-UXERG,56.9,High,Van Nuys,Female,Yes,No,No,Month-to-month,103.6,18
+6719-OXYBR,56.9,High,California City,Male,No,No,No,Month-to-month,85.3,15
+4480-QQRHC,56.9,High,Hydesville,Female,Yes,No,No,Month-to-month,74.05,8
+9552-TGUZV,56.9,High,Upland,Male,No,Yes,No,Month-to-month,75.0,8
+9058-MJLZC,56.8,High,Yuba City,Female,No,No,No,Month-to-month,94.6,24
+4546-FOKWR,56.8,High,Los Gatos,Female,No,No,No,Month-to-month,74.75,16
+8645-KWHJO,56.8,High,San Gabriel,Male,No,No,No,Month-to-month,55.0,14
+5543-QDCRY,56.8,High,San Francisco,Male,No,No,No,Month-to-month,56.4,4
+4360-PNRQB,56.8,High,Yucca Valley,Male,No,No,No,Month-to-month,75.6,18
+3312-ZWLGF,56.7,High,Acton,Male,Yes,Yes,No,Month-to-month,79.3,29
+9529-OFXHY,56.6,High,Elk Creek,Male,No,No,No,Month-to-month,87.75,15
+2468-SJFLM,56.6,High,Biggs,Male,No,No,No,Month-to-month,74.3,1
+0581-MDMPW,56.5,High,San Jose,Female,No,No,No,Month-to-month,88.95,24
+1384-RCUXW,56.4,High,French Gulch,Male,No,No,No,Month-to-month,80.55,16
+6994-KERXL,56.4,High,Avalon,Male,No,No,No,Month-to-month,55.9,4
+5016-IBERQ,56.3,High,Simi Valley,Male,No,Yes,No,Month-to-month,84.25,23
+5144-TVGLP,56.2,High,Los Angeles,Male,Yes,No,No,Month-to-month,94.75,38
+8778-LMWTJ,56.2,High,River Pines,Female,No,No,No,Month-to-month,74.85,9
+4128-ETESU,56.1,High,Pasadena,Female,Yes,Yes,No,Month-to-month,99.7,47
+8818-DOPVL,56.1,High,El Cerrito,Female,Yes,No,No,Month-to-month,104.45,46
+9093-FPDLG,56.1,High,Hilmar,Female,No,No,No,Month-to-month,94.2,11
+6652-YFFJO,56.0,High,Tuolumne,Female,No,No,No,Month-to-month,64.9,11
+8040-MNRTF,55.9,High,Taft,Female,No,No,No,Month-to-month,71.1,1
+1319-YLZJG,55.8,High,Dutch Flat,Male,No,Yes,No,Month-to-month,84.6,12
+1304-BCCFO,55.8,High,Redlands,Male,No,Yes,No,Month-to-month,70.05,9
+4718-DHSMV,55.8,High,Llano,Female,No,No,No,Month-to-month,35.8,11
+7855-DIWPO,55.8,High,Sloughhouse,Female,No,No,No,Month-to-month,68.65,21
+4257-GAESD,55.8,High,Dinuba,Female,No,No,No,Month-to-month,45.0,6
+3916-NRPAP,55.7,High,Escalon,Male,No,No,No,Month-to-month,85.7,3
+5533-NHFRF,55.7,High,San Jose,Male,Yes,No,No,Month-to-month,44.4,7
+2424-WVHPL,55.7,High,Redondo Beach,Male,Yes,No,No,Month-to-month,74.7,1
+2832-KJCRD,55.7,High,Los Angeles,Female,No,No,No,Month-to-month,103.65,38
+6559-PDZLR,55.7,High,Desert Center,Male,No,No,No,Month-to-month,98.65,26
+7126-RBHSD,55.7,High,Lathrop,Female,No,Yes,No,Month-to-month,78.9,17
+5760-FXFVO,55.7,High,Pleasant Grove,Male,No,No,No,Month-to-month,78.95,6
+2697-NQBPF,55.6,High,Fulton,Male,No,No,No,Month-to-month,105.35,34
+3002-WQZWT,55.6,High,Murrieta,Female,No,No,No,Month-to-month,74.2,29
+0650-BWOZN,55.6,High,Aguanga,Female,Yes,No,No,Month-to-month,73.55,18
+1307-ATKGB,55.6,High,Santa Clara,Male,No,No,No,Month-to-month,89.55,24
+6778-YSNIH,55.5,High,Riverside,Female,No,No,No,Month-to-month,59.0,2
+8687-BAFGU,55.5,High,Clovis,Male,No,No,No,Month-to-month,74.0,1
+3717-OEAUQ,55.4,High,Ione,Male,No,No,No,Month-to-month,70.7,2
+3956-MGXOG,55.4,High,Modesto,Female,No,No,No,Month-to-month,80.6,28
+0376-OIWME,55.4,High,San Ysidro,Male,No,Yes,No,Month-to-month,93.6,36
+7895-VONWT,55.4,High,Manhattan Beach,Female,No,No,No,Month-to-month,48.25,25
+2739-CACDQ,55.3,High,La Jolla,Female,Yes,No,No,Month-to-month,82.65,17
+2501-XWWTZ,55.3,High,San Clemente,Male,No,No,No,Month-to-month,70.2,11
+0114-PEGZZ,55.2,High,Round Mountain,Female,No,No,No,Month-to-month,107.55,33
+7586-ZATGZ,55.1,High,Ravendale,Male,No,No,No,Month-to-month,84.9,40
+3955-JBZZM,55.1,High,Hermosa Beach,Male,No,No,No,Month-to-month,78.8,20
+8456-QDAVC,55.1,High,Winterhaven,Male,No,No,No,Month-to-month,78.7,19
+2675-DHUTR,55.1,High,Big Pine,Male,Yes,Yes,No,Month-to-month,98.9,58
+5950-AAAGJ,55.0,High,Playa Del Rey,Male,No,No,No,Month-to-month,84.3,18
+1391-UBDAR,55.0,High,Riverside,Male,No,No,No,Month-to-month,72.9,11
+2916-BQZLN,55.0,High,Reseda,Male,No,No,No,Month-to-month,84.75,19
+0212-ISBBF,55.0,High,Berkeley,Female,No,No,No,Month-to-month,50.35,22
+1399-UBQIU,55.0,High,Orange,Male,No,No,No,Month-to-month,69.35,11
+2322-VCZHZ,54.9,High,El Portal,Male,Yes,Yes,No,Month-to-month,90.0,23
+0439-IFYUN,54.8,High,Westley,Female,Yes,No,No,Month-to-month,74.7,18
+6522-YRBXD,54.8,High,Anaheim,Male,Yes,Yes,No,Month-to-month,94.55,35
+0096-BXERS,54.8,High,Inverness,Female,No,Yes,No,Month-to-month,50.35,6
+0599-XNYDO,54.6,High,Graton,Female,No,Yes,No,Month-to-month,69.8,20
+6212-ATMLK,54.5,High,Rancho Cucamonga,Female,No,No,No,Month-to-month,95.7,50
+4373-VVHQL,54.5,High,Arroyo Grande,Male,No,No,No,Month-to-month,44.75,1
+6599-SFQVE,54.5,High,Santa Clara,Female,No,No,No,Month-to-month,55.0,6
+8705-WZCYL,54.5,High,Encinitas,Male,No,No,No,Month-to-month,44.8,1
+5226-NOZFC,54.4,High,Modesto,Male,No,No,No,Month-to-month,85.75,26
+0817-HSUSE,54.4,High,Altadena,Male,No,No,No,Month-to-month,75.5,1
+7562-UXTPG,54.4,High,Canoga Park,Female,No,No,No,Month-to-month,70.15,13
+9274-UARKJ,54.2,High,Modesto,Female,No,No,No,Month-to-month,83.2,15
+0093-EXYQL,54.0,High,Ojai,Female,Yes,No,No,Month-to-month,91.55,40
+1101-SSWAG,54.0,High,Berkeley,Female,No,Yes,No,Month-to-month,51.1,15
+3914-FDRHP,54.0,High,Warner Springs,Male,No,No,No,Month-to-month,86.25,9
+0224-RLWWD,53.9,High,Calexico,Female,Yes,No,No,Month-to-month,44.3,2
+9518-XXBXE,53.9,High,Patterson,Male,Yes,Yes,No,Month-to-month,75.3,10
+4238-JSSWH,53.8,High,Porterville,Female,Yes,Yes,No,Month-to-month,102.05,35
+2070-XYMFH,53.8,High,Long Beach,Female,Yes,No,No,Month-to-month,79.35,23
+3853-LYGAM,53.7,High,Meadow Vista,Male,No,No,No,Month-to-month,95.65,17
+2523-EWWZL,53.7,High,Blythe,Female,No,Yes,No,Month-to-month,76.1,27
+1730-ZMAME,53.7,High,Ontario,Female,Yes,No,No,Month-to-month,79.5,32
+8486-AYEQH,53.6,High,Guatay,Female,No,No,No,Month-to-month,76.05,31
+1580-BMCMR,53.6,High,Tehachapi,Male,Yes,No,No,Month-to-month,87.3,19
+1833-TCXKK,53.6,High,San Bernardino,Male,No,Yes,No,Month-to-month,107.75,45
+0082-OQIQY,53.6,High,Farmington,Male,No,No,No,Month-to-month,94.2,29
+8584-KMVXD,53.6,High,Calistoga,Female,No,No,No,Month-to-month,75.6,8
+3966-HRMZA,53.5,High,Bishop,Female,Yes,No,No,Month-to-month,75.05,3
+2507-QZPQS,53.4,High,La Mirada,Male,No,No,No,Month-to-month,95.7,15
+5019-GQVCR,53.4,High,Westlake Village,Male,Yes,No,No,Month-to-month,84.85,43
+3088-LHEFH,53.4,High,Pollock Pines,Female,No,No,No,Month-to-month,79.0,11
+5630-IXDXV,53.4,High,Reedley,Female,No,No,No,Month-to-month,106.35,47
+5647-FXOTP,53.3,High,Santa Ysabel,Female,Yes,Yes,No,Month-to-month,105.9,60
+7011-CVEUC,53.3,High,Chula Vista,Male,No,Yes,No,Month-to-month,95.7,25
+0869-PAPRP,53.2,High,Pixley,Female,Yes,Yes,No,Month-to-month,85.7,26
+0708-LGSMF,53.2,High,Milpitas,Male,No,Yes,No,Month-to-month,65.85,13
+9927-DSWDF,53.1,High,Palos Verdes Peninsula,Male,No,Yes,No,Month-to-month,104.6,22
+2800-QQUSO,53.1,High,Riverside,Male,No,No,No,Month-to-month,100.3,42
+3439-GVUSX,53.0,High,Lookout,Male,No,No,No,Month-to-month,24.4,1
+5035-BVCXS,53.0,High,Loyalton,Male,No,No,No,Month-to-month,75.9,11
+7508-SMHXL,53.0,High,San Francisco,Female,Yes,No,No,Month-to-month,89.0,15
+1436-ZMJAN,53.0,High,Gerber,Female,No,Yes,No,Month-to-month,67.8,10
+5626-MGTUK,52.9,High,Chatsworth,Female,No,No,No,Month-to-month,89.1,20
+6217-TOWGS,52.9,High,San Jose,Female,No,Yes,No,Month-to-month,75.4,17
+6519-CFDBX,52.8,High,Torrance,Female,No,No,No,Month-to-month,45.4,2
+1173-NOEYG,52.7,High,Santa Margarita,Female,No,Yes,No,Month-to-month,90.15,27
+6377-WHAOX,52.7,High,Gualala,Female,No,Yes,No,Month-to-month,106.15,60
+9895-VFOXH,52.7,High,Scotia,Female,No,No,No,Month-to-month,24.4,1
+9026-LHEVG,52.7,High,Boulevard,Female,No,No,No,Month-to-month,40.75,9
+6158-HDPXZ,52.6,High,San Diego,Male,No,No,No,Month-to-month,25.35,1
+2823-LKABH,52.6,High,Rancho Mirage,Female,No,No,No,Month-to-month,95.05,18
+8490-BXHEO,52.6,High,Lucerne Valley,Male,Yes,No,No,Month-to-month,80.55,18
+4553-DVPZG,52.5,High,Daly City,Female,No,Yes,No,Month-to-month,101.35,62
+3055-MJDSB,52.5,High,Planada,Male,No,No,No,Month-to-month,24.6,9
+5650-YLIBA,52.4,High,Lakeport,Male,No,No,No,Month-to-month,81.15,31
+8785-CJSHH,52.4,High,West Sacramento,Female,No,Yes,No,Month-to-month,99.8,60
+6034-YMTOB,52.4,High,Arcadia,Female,No,No,No,Month-to-month,75.65,5
+3352-ALMCK,52.4,High,Navarro,Male,No,No,No,Month-to-month,102.65,40
+2675-OTVVJ,52.4,High,Novato,Male,Yes,Yes,No,Month-to-month,89.45,31
+7852-LECYP,52.2,High,Los Angeles,Male,Yes,Yes,No,Month-to-month,93.8,13
+2974-GGUXS,52.1,High,Granite Bay,Female,Yes,Yes,No,Month-to-month,91.95,36
