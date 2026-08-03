@@ -1,0 +1,501 @@
+customerid,senior_citizen,partner,dependents,tenure_months,phone_service,paperless_billing,monthly_charges,total_charges,churn_value,churn_reason,churn_probability,gender,multiple_lines,internet_service,online_security,online_backup,device_protection,tech_support,streaming_tv,streaming_movies,contract,payment_method
+9174-FKWZE,1,0,0,1,1,1,19.45,19.45,1,Limited range of services,0.9657295392959138,Female,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Electronic check
+3068-OMWZA,1,0,0,1,1,1,88.8,88.8,1,Competitor made better offer,0.9496505939584944,Male,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+0107-YHINA,0,0,0,1,1,1,99.75,99.75,1,Attitude of support person,0.948595645609688,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+9497-QCMMS,1,0,0,1,1,1,93.55,93.55,1,Competitor made better offer,0.9481047423282538,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+9300-AGZNL,1,0,0,1,1,1,94.0,94.0,1,Product dissatisfaction,0.947874479170359,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+5419-JPRRN,0,0,0,1,1,1,101.45,101.45,1,Extra data charges,0.9478350049182808,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+6521-YYTYI,0,0,0,1,1,1,93.3,93.3,1,Moved,0.9462292031488018,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+4826-XTSOH,1,1,0,1,1,1,86.05,86.05,1,Attitude of support person,0.9442756389167803,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+0295-PPHDO,0,0,0,1,1,1,95.45,95.45,1,Attitude of support person,0.9431004350521036,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+8149-RSOUN,0,0,0,1,1,1,93.85,93.85,1,Competitor offered more data,0.9428081569119976,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+4910-GMJOT,0,0,0,1,1,1,94.6,94.6,1,Don't know,0.9428081569119976,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+6982-UQZLY,1,1,0,1,1,1,20.85,20.85,1,Attitude of support person,0.9410321494418868,Female,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Mailed check
+5178-LMXOP,1,1,0,1,1,1,95.1,95.1,1,Price too high,0.9405888200982429,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+8603-IJWDN,0,0,0,1,1,1,86.6,86.6,1,Competitor offered higher download speeds,0.9398048776116658,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+1069-XAIEM,1,0,0,1,1,1,85.05,85.05,1,Competitor had better devices,0.9396017928046216,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+5192-EBGOV,1,0,0,1,1,1,85.7,85.7,1,Competitor offered higher download speeds,0.9390663363650807,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+3097-NQYSN,1,1,0,2,1,1,86.85,156.35,1,Competitor had better devices,0.9361683234282938,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Mailed check
+9282-IZGQK,0,0,0,1,1,1,85.0,85.0,1,Don't know,0.93616312259972,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9124-LHCJQ,0,0,0,1,1,1,85.45,85.45,1,Price too high,0.9359309379696316,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Mailed check
+7853-GVUDZ,0,1,1,1,1,1,20.15,20.15,1,Lack of self-service on Website,0.9358447142812092,Female,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Credit card (automatic)
+8779-QRDMV,1,0,0,1,0,1,39.65,39.65,1,Competitor offered more data,0.9330243446139715,Male,No phone service,DSL,No,No,Yes,No,No,Yes,Month-to-month,Electronic check
+8775-LHDJH,1,1,0,1,1,1,90.6,90.6,1,Don't know,0.9327221444994432,Female,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+7024-OHCCK,1,0,0,2,1,1,93.85,170.85,1,Don't know,0.9318649415887996,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+4102-OQUPX,1,1,0,1,1,1,74.4,74.4,1,Competitor made better offer,0.931846607824675,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+3988-RQIXO,1,0,0,1,1,1,91.3,91.3,1,Attitude of service provider,0.931753404060568,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+9725-SCPZG,0,0,0,1,1,1,90.85,90.85,1,Price too high,0.9316451704771552,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+7274-RTAPZ,0,0,0,1,1,1,90.55,90.55,1,Product dissatisfaction,0.9316451704771552,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+4424-TKOPW,1,0,0,2,1,1,93.85,196.75,1,Lack of affordable download/upload speed,0.9313129319077842,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+2720-WGKHP,1,0,0,2,1,1,94.0,181.7,1,Don't know,0.9313129319077842,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+3027-ZTDHO,0,0,0,1,1,1,89.9,89.9,1,Don't know,0.9311538893493192,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+7216-EWTRS,1,1,0,1,1,1,100.8,100.8,1,Attitude of service provider,0.9311237858265862,Female,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+0970-ETWGE,0,0,0,1,1,1,89.55,89.55,1,Competitor had better devices,0.9307233858096592,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+3049-NDXFL,0,0,0,1,1,0,85.8,85.8,1,Extra data charges,0.9305890480907638,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Mailed check
+8740-CRYFY,0,0,0,1,1,1,78.95,78.95,1,Competitor offered higher download speeds,0.9294315108880996,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+1761-AEZZR,0,0,0,1,1,1,79.55,79.55,1,Don't know,0.9294315108880996,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+5960-WPXQM,0,0,0,1,1,1,79.05,79.05,1,Lack of self-service on Website,0.9294315108880996,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+2514-GINMM,0,0,0,1,1,1,79.5,79.5,1,Attitude of service provider,0.9294315108880996,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+3722-WPXTK,0,0,0,1,1,1,88.35,88.35,1,Competitor offered higher download speeds,0.9291769091327629,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+1415-YFWLT,1,0,0,1,1,1,89.3,89.3,1,Attitude of support person,0.9290893544375862,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+9248-OJYKK,1,0,0,1,1,1,76.45,76.45,1,Competitor offered higher download speeds,0.9289973738098004,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+3158-MOERK,0,0,0,2,1,1,96.0,174.8,1,Competitor offered more data,0.9288343065069092,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+8098-LLAZX,1,0,0,4,1,1,95.45,396.1,1,Service dissatisfaction,0.9287964750508734,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+7851-WZEKY,0,0,0,2,1,1,95.15,196.9,1,Competitor made better offer,0.928564036236639,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+5597-GLBUC,0,0,0,1,1,1,85.45,85.45,1,Lack of affordable download/upload speed,0.9283815976669604,Female,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+6894-LFHLY,1,0,0,1,1,1,75.75,75.75,1,Competitor offered higher download speeds,0.9282369720881364,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+5134-IKDAY,0,1,0,1,1,1,69.8,69.8,1,Service dissatisfaction,0.9282296532704896,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1455-ESIQH,0,0,0,1,1,1,89.1,89.1,1,Moved,0.928184493613896,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+7180-PISOG,0,1,0,1,1,1,74.5,74.5,1,Attitude of service provider,0.9281071037125882,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7503-ZGUZJ,0,0,0,1,1,1,84.65,84.65,1,Lack of self-service on Website,0.9278954061069512,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Mailed check
+1853-UDXBW,0,1,0,1,1,1,70.0,70.0,1,Price too high,0.9277902388571628,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+0495-RVCBF,0,0,0,1,1,1,79.7,79.7,1,Don't know,0.9276896195324232,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+7594-RQHXR,0,0,0,1,1,1,79.6,79.6,1,Deceased,0.9276896195324232,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+4695-WJZUE,1,0,0,2,1,1,88.55,179.25,1,Attitude of support person,0.9274384511935015,Female,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Electronic check
+2868-MZAGQ,0,0,0,1,1,1,79.25,79.25,1,Service dissatisfaction,0.9273117953612412,Male,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9300-RENDD,0,0,0,1,1,1,79.95,79.95,1,Attitude of support person,0.9271012883107,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+1447-GIQMR,0,1,0,1,1,1,69.15,69.15,1,Competitor offered more data,0.9270018584703512,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1374-DMZUI,1,0,0,4,1,1,94.3,424.45,1,Competitor made better offer,0.9269281449064272,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+8058-INTPH,0,0,0,1,1,1,79.65,79.65,1,Competitor offered more data,0.9268681259899616,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+2506-TNFCO,1,1,0,1,1,1,69.55,69.55,1,Network reliability,0.9268189481855538,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4822-RVYBB,1,0,0,8,1,1,100.6,819.4,1,Competitor offered higher download speeds,0.926776312810698,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+0723-DRCLG,1,1,0,1,1,1,74.45,74.45,1,Competitor made better offer,0.9266767096057984,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2004-OCQXK,0,0,0,1,1,1,81.95,81.95,1,Limited range of services,0.9263544641299232,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+3551-HUAZH,1,0,0,1,1,1,74.4,74.4,1,Price too high,0.9262611166113228,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4988-IQIGL,1,0,0,1,1,1,75.35,75.35,1,Lack of self-service on Website,0.9261377331612096,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4806-HIPDW,0,1,0,1,1,1,68.95,68.95,1,Limited range of services,0.9258678599468924,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+6567-HOOPW,1,0,0,1,1,1,79.2,79.2,1,Competitor made better offer,0.9257145683638291,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+6513-EECDB,1,1,0,1,1,1,73.55,73.55,1,Price too high,0.9256681335638806,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+0781-LKXBR,1,0,0,9,1,1,100.5,918.6,1,Price too high,0.9255775227028048,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+5240-IJOQT,1,0,0,1,1,1,74.7,74.7,1,Competitor offered higher download speeds,0.9255703867886198,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2660-EMUBI,1,0,0,10,1,1,95.35,898.35,1,Attitude of support person,0.9253315294922296,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+3643-AHCFP,1,1,0,7,1,1,95.6,644.35,1,Competitor made better offer,0.925225492831953,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Bank transfer (automatic)
+9681-OXGVC,0,0,0,5,1,1,100.5,514.0,1,Competitor made better offer,0.9250798237137304,Female,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+8062-YBDOE,1,0,0,1,1,1,69.65,69.65,1,Don't know,0.9250575246807138,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+5539-TMZLF,1,0,0,1,1,1,69.75,69.75,1,Product dissatisfaction,0.9250575246807138,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7206-GZCDC,1,0,0,1,1,1,69.25,69.25,1,Competitor offered higher download speeds,0.9248318787589122,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7577-SWIFR,0,0,0,1,1,1,89.25,89.25,0,Customer hasn't churned,0.9248187816514364,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+6502-MJQAE,0,0,0,1,1,1,69.6,69.6,1,Attitude of support person,0.924646670785554,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7254-IQWOZ,0,0,0,1,1,1,69.65,69.65,1,Network reliability,0.924646670785554,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9025-AOMKI,0,0,0,6,1,1,93.55,536.4,1,Moved,0.924640669923786,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Bank transfer (automatic)
+3428-XZMAZ,0,0,0,1,1,1,69.35,69.35,1,Long distance charges,0.9246356959265608,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+6457-GIRWB,0,0,0,1,1,1,69.35,69.35,1,Attitude of service provider,0.9246356959265608,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8375-DKEBR,1,0,0,1,1,1,69.6,69.6,1,Attitude of support person,0.9245548015208648,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4871-JTKJF,1,0,0,1,1,1,69.65,69.65,1,Attitude of service provider,0.9245548015208648,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2636-ALXXZ,1,0,0,1,1,1,69.6,69.6,1,Poor expertise of online support,0.9245548015208648,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1820-TQVEV,0,0,0,1,1,1,69.55,69.55,1,Attitude of support person,0.9244708572168834,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9546-CQJSU,0,0,0,2,1,1,91.4,193.6,1,Competitor had better devices,0.924088069627746,Female,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+5797-APWZC,0,0,0,1,1,0,90.6,90.6,1,Competitor offered higher download speeds,0.9239451571306588,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+7294-TMAOP,0,0,0,1,1,0,90.55,90.55,1,Competitor made better offer,0.9239451571306588,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+4550-EVXNY,0,0,0,1,1,1,69.65,69.65,1,Competitor offered higher download speeds,0.923848926815812,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7665-TOALD,0,0,0,1,1,1,69.6,69.6,1,Competitor offered higher download speeds,0.923848926815812,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+5542-TBBWB,0,0,0,1,1,1,69.9,69.9,0,Customer hasn't churned,0.9238069761290656,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4510-HIMLV,0,0,0,1,1,1,69.8,69.8,1,Network reliability,0.9238069761290656,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9804-ICWBG,0,0,0,1,1,1,69.9,69.9,1,Attitude of support person,0.9238069761290656,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+5875-YPQFJ,0,0,0,1,1,1,69.9,69.9,1,Competitor offered higher download speeds,0.9238069761290656,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4603-JANFB,0,0,0,1,1,1,69.85,69.85,1,Poor expertise of online support,0.9238069761290656,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2725-KXXWT,0,1,0,1,1,1,90.75,90.75,1,Lack of self-service on Website,0.9237992721640408,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+5550-VFRLC,1,0,0,1,1,1,69.85,69.85,1,Limited range of services,0.9237151068643762,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9019-QVLZD,0,0,0,1,1,0,79.55,79.55,1,Competitor made better offer,0.9236916904200182,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+0488-GSLFR,0,0,0,1,1,1,69.5,69.5,1,Product dissatisfaction,0.9235167208997376,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8580-AECUZ,1,0,0,1,1,1,79.1,79.1,1,Extra data charges,0.9234884824405742,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+8000-REIQB,1,0,0,1,1,1,69.95,69.95,1,Competitor offered higher download speeds,0.9230986685082118,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+5494-HECPR,0,0,0,1,1,1,80.25,80.25,1,Moved,0.9229539362409678,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+7660-HDPJV,0,0,0,1,1,1,69.2,69.2,1,Poor expertise of online support,0.9229412634909676,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9728-FTTVZ,0,0,0,1,1,1,69.2,69.2,1,Lack of self-service on Website,0.9229412634909676,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8945-GRKHX,0,0,0,1,1,0,78.65,78.65,1,Competitor had better devices,0.9228330330466468,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+5277-ZLOOR,1,0,0,2,1,1,85.55,187.45,1,Network reliability,0.9227109694564388,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+6108-OQZDQ,0,1,0,4,1,1,97.95,384.5,1,Attitude of service provider,0.9227057567196648,Female,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+5299-SJCZT,0,0,0,3,1,1,101.55,298.35,1,Network reliability,0.9226307746427368,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Bank transfer (automatic)
+6861-XWTWQ,1,1,0,7,1,1,99.25,665.45,1,Lack of self-service on Website,0.9224151130028752,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+5567-WSELE,1,1,0,3,1,1,94.6,279.55,1,Competitor had better devices,0.9220407278019046,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+9057-SIHCH,0,0,0,3,1,1,96.6,291.9,1,Price too high,0.9219611593114962,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+2656-TABEH,0,1,0,4,1,1,100.2,420.2,1,Service dissatisfaction,0.9218449537740576,Male,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+4927-WWOOZ,0,1,0,2,1,1,91.45,171.45,0,Customer hasn't churned,0.9218149914519984,Male,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+2777-PHDEI,0,0,0,1,1,0,78.05,78.05,1,Competitor offered more data,0.9217483809366698,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+8473-VUVJN,1,0,0,1,1,1,73.65,73.65,1,Attitude of service provider,0.9216735764031172,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4614-NUVZD,0,0,0,1,1,1,81.1,81.1,1,Competitor offered more data,0.9213544641299232,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+3387-VATUS,0,0,0,5,1,1,94.85,462.8,1,Attitude of service provider,0.9211398975938542,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Bank transfer (automatic)
+2012-NWRPA,1,1,0,11,1,1,99.55,1131.2,1,Competitor made better offer,0.9211131074212052,Female,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+5393-RXQSZ,0,0,0,1,1,0,79.6,79.6,1,Attitude of support person,0.9208896687237328,Male,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9787-XVQIU,0,0,0,1,1,1,75.3,75.3,1,Attitude of support person,0.9208479300089089,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9223-UCPVT,0,0,0,1,1,0,94.4,94.4,1,Lack of affordable download/upload speed,0.9207861929376588,Female,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+4626-GYCZP,0,0,0,7,1,1,93.85,635.6,1,Network reliability,0.9206957491373248,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+8372-JUXUI,0,0,0,1,1,1,74.35,74.35,1,Service dissatisfaction,0.9205289942759132,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1455-UGQVH,0,1,0,10,1,1,98.5,1037.75,1,Lack of self-service on Website,0.9204996924225746,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+6618-RYATB,0,0,0,1,1,1,79.55,79.55,1,Price too high,0.9201257631658176,Female,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Mailed check
+0318-QUUOB,0,1,0,1,1,1,80.55,80.55,1,Service dissatisfaction,0.9200481978932618,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+1157-BQCUW,0,0,0,1,1,1,74.95,74.95,1,Attitude of service provider,0.9199860404366496,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+6358-LYNGM,0,0,0,1,1,1,74.9,74.9,1,Moved,0.9199860404366496,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8161-QYMTT,0,0,0,7,1,1,94.1,701.3,0,Customer hasn't churned,0.9199452748642498,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+2609-IAICY,0,0,0,1,1,1,77.15,77.15,1,Limited range of services,0.9195117484718816,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+3716-BDVDB,0,0,0,1,1,1,69.1,69.1,1,Competitor had better devices,0.9194859047228624,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2202-CUYXZ,0,0,0,1,1,1,84.85,84.85,1,Long distance charges,0.9191357853119388,Male,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+5380-AFSSK,0,0,0,5,1,1,93.9,486.85,1,Don't know,0.9190939590567762,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Mailed check
+4236-XPXAV,0,1,0,5,1,1,99.15,465.05,1,Moved,0.9185668716133863,Female,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Mailed check
+6702-OHFWR,1,0,0,1,0,1,43.3,43.3,1,Don't know,0.9185402654894764,Male,No phone service,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Electronic check
+6416-TVAIH,0,1,0,1,1,1,68.5,68.5,1,Competitor offered more data,0.9184002133862696,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2968-SSGAA,0,0,0,10,1,1,100.6,1060.2,1,Competitor offered more data,0.918377246360874,Female,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+0655-RBDUG,0,0,0,7,1,1,98.05,713.0,1,Competitor offered more data,0.918355711375305,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Bank transfer (automatic)
+7908-QCBCA,0,1,0,1,1,1,69.4,69.4,1,Competitor had better devices,0.9183494490790676,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+3801-HMYNL,0,1,0,1,1,0,89.15,89.15,1,Long distance charges,0.9182632605221448,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Mailed check
+6457-USBER,0,0,0,1,1,1,80.8,80.8,1,Moved,0.9181690660671156,Male,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+2462-XIIJB,0,0,0,5,1,1,92.5,452.7,1,Competitor offered more data,0.9180805949060556,Male,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+0679-IDSTG,1,1,0,1,1,1,69.25,69.25,1,Price too high,0.9180033664748108,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+3422-LYEPQ,0,1,0,1,1,1,71.0,71.0,1,Attitude of support person,0.91780365841532,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7493-TPUWZ,0,0,0,1,1,1,79.15,79.15,1,Lack of self-service on Website,0.9173746263780544,Male,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+6023-YEBUP,0,0,0,3,1,1,100.95,329.95,1,Competitor offered higher download speeds,0.9172674506095966,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+6857-VWJDT,0,0,0,1,1,0,95.65,95.65,1,Attitude of service provider,0.9169592034737803,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Mailed check
+1062-LHZOD,0,1,0,1,1,1,69.9,69.9,1,Moved,0.9168338013639328,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+0259-GBZSH,0,0,0,2,1,1,85.65,181.5,1,Product dissatisfaction,0.9166678991547929,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+2865-TCHJW,1,0,0,4,1,1,89.2,346.2,1,Competitor had better devices,0.9166551790299526,Female,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+6356-ELRKD,0,0,0,1,1,1,95.6,95.6,1,Don't know,0.91651664056924,Female,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Electronic check
+5834-ASPWA,0,0,0,1,1,1,75.45,75.45,1,Attitude of support person,0.9160275707274717,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+3049-SOLAY,0,1,0,3,1,1,95.2,292.85,1,Competitor offered higher download speeds,0.915639133507139,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+3006-XIMLN,0,0,0,2,1,1,94.2,193.8,1,Lack of self-service on Website,0.915593595070391,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Bank transfer (automatic)
+6474-FVJLC,0,0,0,2,1,1,86.0,165.45,1,Attitude of support person,0.9155668115578632,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+0564-JJHGS,0,0,0,9,1,1,95.5,829.1,1,Limited range of services,0.9155037029841272,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+6372-RFVNS,0,1,0,1,1,0,78.8,78.8,1,Attitude of service provider,0.9154975550567828,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+1452-VOQCH,0,0,0,1,1,1,75.1,75.1,0,Customer hasn't churned,0.915491658414178,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2545-EBUPK,1,0,0,2,1,1,84.05,186.05,0,Customer hasn't churned,0.9151393444068816,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+8348-HFYIV,0,0,0,2,0,1,49.25,90.35,1,Limited range of services,0.9147212839519732,Male,No phone service,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+5275-SQEIZ,0,0,0,1,1,1,80.85,80.85,1,Competitor had better devices,0.9146767558724634,Male,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Mailed check
+8816-VXNZD,0,0,0,1,1,1,75.1,75.1,1,Lack of self-service on Website,0.9145389757241368,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1833-VGRUM,1,0,0,1,1,1,74.2,74.2,1,Price too high,0.9145164217460016,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2446-BEGGB,1,0,0,6,1,1,98.25,560.6,1,Attitude of support person,0.9143369968156996,Female,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+4415-IJZTP,0,0,0,1,1,1,74.5,74.5,1,Competitor had better devices,0.9140333577466088,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+0702-PGIBZ,0,0,0,4,1,1,101.7,364.55,1,Competitor made better offer,0.9139080809254184,Male,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+3746-EUBYR,0,1,0,1,1,1,74.6,74.6,1,Service dissatisfaction,0.9137003668344056,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Bank transfer (automatic)
+1143-NMNQJ,0,0,0,2,1,1,85.7,169.8,1,Attitude of service provider,0.9135845206212794,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+8380-PEFPE,0,0,0,1,1,1,71.65,71.65,1,Attitude of support person,0.9134199779159994,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4110-PFEUZ,0,0,0,1,1,0,69.55,69.55,1,Competitor had better devices,0.9130725072757738,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+0897-FEGMU,0,1,0,11,1,1,99.5,1056.95,1,Network reliability,0.9130005956522907,Female,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+0684-AOSIH,0,1,0,1,1,1,95.0,95.0,1,Network reliability,0.9128311888400952,Male,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Electronic check
+8884-ADFVN,1,1,0,7,1,1,101.95,700.85,1,Don't know,0.912543085091442,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+7120-RFMVS,0,0,0,1,1,0,84.5,84.5,1,Price too high,0.91233091393673,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+6892-EZDTG,0,1,0,4,1,1,91.65,365.4,1,Extra data charges,0.9123152108897108,Female,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+3811-VBYBZ,0,0,0,7,1,1,99.8,673.25,1,Competitor had better devices,0.9122323582576288,Male,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+0754-UKWQP,0,0,0,2,1,1,95.85,197.7,1,Service dissatisfaction,0.9119112405087592,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+1448-PWKYE,0,1,0,1,1,0,80.0,80.0,1,Competitor had better devices,0.9119053221674398,Male,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+2446-PLQVO,0,0,0,1,1,1,70.3,70.3,1,Don't know,0.9115518540166172,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1363-TXLSL,1,1,0,1,1,1,70.3,70.3,1,Attitude of service provider,0.9113934760475656,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+3276-HDUEG,0,0,0,1,1,1,75.05,75.05,1,Competitor offered higher download speeds,0.9112042110189936,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+7450-NWRTR,1,0,0,12,1,1,99.45,1200.15,1,Competitor offered more data,0.911194991348414,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+7943-RQCHR,0,0,0,9,1,1,94.75,889.9,1,Competitor offered more data,0.911072132088359,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+5150-ITWWB,1,0,0,3,1,1,94.85,335.75,0,Customer hasn't churned,0.9110401097867878,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+7488-MXJIV,0,0,0,4,1,1,85.65,321.65,1,Attitude of support person,0.9109328044285496,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+6960-HVYXR,0,0,0,1,1,0,76.0,76.0,1,Competitor made better offer,0.9109013376904636,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8992-JQYUN,0,1,0,1,0,1,50.35,50.35,1,Competitor offered more data,0.9104016573188912,Male,No phone service,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+2205-YMZZJ,1,0,0,7,1,1,84.8,546.95,1,Competitor made better offer,0.9102585077764476,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+5583-SXDAG,0,1,0,1,1,0,70.0,70.0,1,Don't know,0.909668886084058,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7465-ZZRVX,0,0,0,1,1,1,70.35,70.35,0,Customer hasn't churned,0.9096220294552136,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1579-KLYDT,0,0,0,7,1,1,90.45,593.45,1,Competitor made better offer,0.909587519716416,Male,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+6653-CBBOM,0,0,0,1,1,1,70.3,70.3,1,Service dissatisfaction,0.9095595110403628,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1031-IIDEO,0,0,0,1,1,1,70.85,70.85,1,Network reliability,0.9095521372830389,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+0742-NXBGR,0,0,0,1,1,1,82.3,82.3,1,Competitor had better devices,0.9094338545821228,Female,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Electronic check
+3727-RJMEO,0,1,0,6,1,1,82.85,460.25,1,Competitor had better devices,0.9092653970875132,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+3707-GNWHM,0,0,0,1,1,1,74.25,74.25,1,Don't know,0.9092350486291024,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+9885-CSMWE,1,0,0,1,1,0,78.45,78.45,1,Product dissatisfaction,0.9090150817585432,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+3874-EQOEP,0,0,1,7,1,0,95.0,655.5,1,Poor expertise of phone support,0.9084939755816968,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Mailed check
+6230-BSUXY,1,0,0,1,1,1,85.0,85.0,1,Network reliability,0.9084147846606208,Female,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Electronic check
+0196-VULGZ,1,1,0,6,1,1,84.35,474.9,1,Deceased,0.9082637897303476,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+7153-OANIO,0,0,0,1,1,0,69.95,69.95,1,Moved,0.9082467696576468,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+3389-YGYAI,1,0,0,8,1,1,105.5,829.55,1,Price too high,0.9078538267743164,Female,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Electronic check
+8644-XLFBW,1,0,0,1,1,1,71.65,71.65,1,Competitor offered more data,0.9077330897275224,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+3494-JCHRQ,0,0,0,1,1,1,70.05,70.05,1,Attitude of support person,0.9074403668508404,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1628-BIZYP,0,0,0,1,1,1,85.0,85.0,0,Customer hasn't churned,0.9072275798821384,Male,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Electronic check
+2982-IHMFT,1,0,0,1,1,1,74.45,74.45,1,Price too high,0.9071920133379427,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+2454-RPBRZ,1,1,0,12,1,1,98.1,1060.2,1,Service dissatisfaction,0.9071580632159388,Female,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Electronic check
+6630-UJZMY,1,1,0,4,1,1,83.25,308.05,0,Customer hasn't churned,0.9070448521603592,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+3066-RRJIO,0,0,0,1,1,1,69.95,69.95,1,Competitor made better offer,0.9070297570557412,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+1925-TIBLE,0,1,0,7,1,1,86.5,582.5,1,Competitor offered higher download speeds,0.9067376030550452,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+5884-GCYMI,0,0,0,1,1,0,69.4,69.4,1,Product dissatisfaction,0.9066948943045802,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+2034-GDRCN,0,0,0,2,1,1,90.4,168.2,1,Don't know,0.9065541159187512,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+7439-DKZTW,0,0,0,1,1,1,80.55,80.55,0,Customer hasn't churned,0.9064084239470004,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+4274-OWWYO,0,0,0,1,1,1,74.35,74.35,1,Deceased,0.9061819879229744,Male,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+3198-VELRD,0,1,0,3,1,1,84.75,264.85,1,Attitude of support person,0.9061451343103382,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Bank transfer (automatic)
+1086-LXKFY,0,1,0,1,1,1,69.1,69.1,1,Don't know,0.906027483534405,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+0328-GRPMV,0,0,0,1,1,1,70.1,70.1,1,Competitor had better devices,0.90587396305596,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4702-IOQDC,0,0,0,1,1,1,70.1,70.1,1,Competitor offered higher download speeds,0.90587396305596,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7089-IVVAZ,0,0,0,8,1,1,103.35,847.3,1,Competitor offered more data,0.9058341693138524,Female,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Bank transfer (automatic)
+4501-EQDRN,0,0,0,1,1,0,69.7,69.7,1,Attitude of service provider,0.9057758917726212,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Bank transfer (automatic)
+5196-SGOAK,0,0,0,1,1,1,75.7,75.7,1,Attitude of support person,0.9057740740025656,Female,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+5054-IEXZT,0,0,0,1,1,1,75.35,75.35,1,Attitude of support person,0.9057455226917206,Male,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+4548-SDBKE,0,0,0,5,1,1,85.2,474.8,1,Attitude of service provider,0.9056479466666127,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+3178-FESZO,0,0,0,1,1,1,100.25,100.25,1,Don't know,0.9049424527886062,Female,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Credit card (automatic)
+5376-DEQCP,0,0,0,1,1,1,70.6,70.6,1,Competitor offered more data,0.904866365992005,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9399-APLBT,0,1,0,1,1,1,74.7,74.7,1,Competitor had better devices,0.904649881188066,Female,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+5293-WXJAK,1,1,0,11,1,1,104.05,1133.65,1,Competitor offered more data,0.9045761038012824,Female,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Bank transfer (automatic)
+4078-SAYYN,0,0,0,11,1,1,100.75,1129.75,1,Long distance charges,0.9041312763004438,Female,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+2867-UIMSS,0,0,0,1,1,0,80.5,80.5,1,Product dissatisfaction,0.9039793828489232,Male,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+3776-EKTKM,1,0,0,1,0,1,36.45,36.45,1,Service dissatisfaction,0.9039088118106215,Female,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,Electronic check
+4759-TRPLW,0,0,0,1,1,0,70.4,70.4,1,Competitor had better devices,0.9035659098950832,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1465-VINDH,0,1,0,10,1,1,102.1,1068.85,1,Competitor offered higher download speeds,0.9035384034389564,Female,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Credit card (automatic)
+3440-JPSCL,0,0,0,6,1,1,99.95,547.65,1,Competitor offered higher download speeds,0.9032429424317092,Female,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Mailed check
+2265-CYWIV,1,1,0,4,1,1,99.6,347.65,1,Network reliability,0.902883245534022,Female,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Electronic check
+4844-JJWUY,1,0,0,1,1,1,86.0,86.0,1,Competitor made better offer,0.9028368296937666,Female,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Electronic check
+1304-NECVQ,1,0,0,2,1,1,78.55,149.55,1,Competitor made better offer,0.902820526594336,Female,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Electronic check
+4912-PIGUY,0,0,0,1,1,1,84.6,84.6,0,Customer hasn't churned,0.9027244904806828,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+7526-BEZQB,0,0,0,12,1,1,96.05,1148.1,1,Lack of self-service on Website,0.902215849895784,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+3765-JXVKY,0,0,0,1,1,1,74.7,74.7,1,Competitor offered more data,0.9021712911839376,Female,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+3177-LASXD,0,0,0,1,1,0,71.35,71.35,1,Poor expertise of phone support,0.902005012724065,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7330-WZLNC,0,0,0,5,1,1,90.8,455.5,1,Competitor offered more data,0.9019733640744492,Female,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+6275-YDUVO,0,0,0,2,1,1,86.2,178.7,1,Attitude of service provider,0.9016172785480986,Female,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Mailed check
+1273-MTETI,1,0,0,4,1,1,88.85,372.45,1,Don't know,0.9015170359086028,Female,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Electronic check
+6496-SLWHQ,1,0,0,3,1,1,105.0,294.45,1,Lack of self-service on Website,0.9014870585682196,Male,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Electronic check
+1915-IOFGU,0,0,0,1,1,0,70.5,70.5,1,Competitor offered higher download speeds,0.9013861580886184,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7409-KIUTL,1,0,0,1,1,1,71.0,71.0,1,Don't know,0.9013778488947004,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9488-HGMJH,1,0,0,1,1,1,71.15,71.15,1,Competitor made better offer,0.9013778488947004,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9603-OAIHC,1,0,0,1,1,1,70.05,70.05,0,Customer hasn't churned,0.9012826152875548,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9172-ANCRX,0,0,0,10,1,1,98.7,973.25,1,Attitude of support person,0.9012740041279278,Female,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Electronic check
+4143-OOBWZ,0,1,0,5,1,1,81.3,416.3,1,Attitude of service provider,0.90082532681316,Male,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+3878-AVSOQ,1,0,0,1,1,1,71.25,71.25,0,Customer hasn't churned,0.9007717882886396,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8739-XNIKG,0,0,0,5,1,1,84.0,424.75,0,Customer hasn't churned,0.9005982123181171,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+4750-ZRXIU,1,0,0,4,1,1,84.6,360.1,1,Lack of self-service on Website,0.9005531992836714,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9611-CTWIH,0,0,0,3,1,1,89.45,240.45,1,Competitor made better offer,0.9004759647591696,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+6969-MVBAI,1,0,0,9,1,1,90.1,816.8,0,Customer hasn't churned,0.900155926821986,Female,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+8051-HJRLT,1,0,0,1,1,1,70.55,70.55,1,Attitude of service provider,0.9001439024927024,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2856-HYAPG,0,0,0,1,1,0,68.65,68.65,1,Price too high,0.9001211655489378,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8593-WHYHV,0,0,0,3,1,1,85.3,264.8,1,Don't know,0.8999087141152127,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+4952-YSOGZ,0,1,0,4,1,1,85.95,381.3,1,Competitor offered more data,0.8995824641477799,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+4192-GORJT,0,1,0,5,1,1,94.45,498.1,1,Service dissatisfaction,0.8993176354187424,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+5383-MMTWC,1,1,0,8,1,1,84.0,613.4,1,Limited range of services,0.8992589503826389,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+3244-DCJWY,0,0,0,1,1,1,70.25,70.25,1,Attitude of support person,0.8991799819336503,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1640-PLFMP,0,0,0,1,1,1,70.25,70.25,0,Customer hasn't churned,0.8991799819336503,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1084-UQCHV,0,0,0,1,1,0,69.75,69.75,1,Attitude of support person,0.8990730852813846,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Bank transfer (automatic)
+2982-VPSGI,0,1,0,11,1,1,94.0,1078.9,1,Competitor made better offer,0.8989623842629594,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+3091-FYHKI,0,0,0,1,0,1,35.45,35.45,1,Network reliability,0.8989495311198133,Male,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,Electronic check
+0841-NULXI,0,0,0,1,0,1,35.55,35.55,1,Don't know,0.8989495311198133,Male,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,Electronic check
+7295-JOMMD,0,0,0,4,1,1,98.1,396.3,1,Competitor made better offer,0.8988839423621282,Female,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Bank transfer (automatic)
+7249-WBIYX,0,1,0,10,1,1,85.6,813.85,1,Competitor offered more data,0.8986032185760842,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+1846-XWOQN,1,0,0,1,1,1,70.15,70.15,1,Competitor made better offer,0.8984460850514445,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9985-MWVIX,0,0,0,1,1,1,70.15,70.15,1,Attitude of support person,0.898347889606605,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+2619-WFQWU,0,0,0,1,1,1,70.15,70.15,1,Competitor offered higher download speeds,0.898347889606605,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+7779-LGOVN,1,1,0,10,1,1,86.65,856.65,1,Limited range of services,0.8979362505758082,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+2672-HUYVI,0,0,0,6,1,1,91.1,455.3,1,Long distance charges,0.8974714523016522,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+8821-XNHVZ,0,1,0,1,1,1,80.05,80.05,1,Competitor offered more data,0.8973812660933486,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Mailed check
+2990-HWIML,0,0,0,6,1,1,89.5,573.3,1,Attitude of service provider,0.8973026931764035,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+0697-ZMSWS,0,0,0,4,1,1,85.65,338.9,1,Limited range of services,0.8971941985104892,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9444-JTXHZ,0,1,0,1,1,0,76.2,76.2,1,Don't know,0.8969434435451543,Male,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Electronic check
+1569-TTNYJ,0,1,0,5,1,1,78.75,412.1,1,Don't know,0.8968968654564072,Male,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+6996-KNSML,0,0,0,1,1,1,74.9,74.9,1,Competitor had better devices,0.8968499808870515,Female,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Electronic check
+8780-IXSTS,0,0,0,6,1,1,90.1,521.3,1,Competitor made better offer,0.8968289403805753,Female,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+3318-NMQXL,0,0,0,3,1,1,92.0,266.8,0,Customer hasn't churned,0.8968244455305506,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+2074-GKOWZ,0,1,0,2,1,1,89.55,185.55,1,Competitor had better devices,0.8966045632385253,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Bank transfer (automatic)
+4795-KTRTH,1,1,0,5,1,1,81.0,371.65,1,Product dissatisfaction,0.8965076939892255,Female,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+3902-FOIGH,1,1,0,12,1,1,101.35,1218.55,1,Product dissatisfaction,0.8958488821179321,Male,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+6432-TWQLB,0,1,0,5,1,1,85.4,401.1,1,Network reliability,0.8954566168432672,Male,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Electronic check
+8972-HJWNV,1,1,0,7,1,1,84.55,646.85,1,Competitor made better offer,0.8953165793397047,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9061-TIHDA,1,1,0,13,1,1,95.25,1233.65,1,Attitude of service provider,0.8949836626845328,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+0023-HGHWL,1,0,0,1,0,1,25.1,25.1,1,Competitor made better offer,0.8947721165044885,Male,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Electronic check
+0515-YPMCW,0,0,0,1,1,1,70.45,70.45,1,Lack of self-service on Website,0.8947392807480399,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+7228-OMTPN,0,0,0,4,1,1,88.45,370.65,1,Don't know,0.8943011845237653,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+8414-MYSHR,1,0,0,5,1,1,91.4,449.75,1,Network reliability,0.8942250962075048,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+1977-STDKI,1,0,0,1,1,1,73.0,73.0,1,Competitor offered more data,0.8941969533750144,Female,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+1724-BQUHA,1,0,0,5,1,1,89.5,477.7,1,Attitude of support person,0.89410684130741,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+6877-TJMBR,0,1,0,1,1,1,84.8,84.8,1,Network reliability,0.8936818654813616,Male,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Electronic check
+5649-VUKMC,0,0,0,12,1,0,95.5,1115.15,1,Lack of self-service on Website,0.8935971680854626,Female,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Mailed check
+6688-UZPWD,0,1,0,11,1,1,102.0,1145.35,1,Competitor offered more data,0.893545387664423,Female,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+4140-MUHUG,1,0,0,3,1,1,86.85,220.95,1,Attitude of service provider,0.8931721205144266,Female,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+5095-AESKG,0,1,0,3,1,1,91.5,242.95,1,Competitor offered higher download speeds,0.8931627857612524,Female,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Credit card (automatic)
+0334-GDDSO,1,0,0,3,1,1,81.35,233.7,1,Service dissatisfaction,0.8931557187689129,Male,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+4951-UKAAQ,0,0,0,4,1,1,88.95,355.2,1,Network reliability,0.8929717943677027,Female,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Electronic check
+1567-DSCIC,0,0,0,8,1,1,94.0,773.65,1,Product dissatisfaction,0.8928166915139912,Male,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Electronic check
+0219-YTZUE,0,1,0,4,1,1,84.8,371.9,1,Don't know,0.8926773417797588,Male,Yes,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Bank transfer (automatic)
+0151-ONTOV,0,0,0,1,1,0,70.9,70.9,1,Attitude of support person,0.8924599462333868,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+7576-OYWBN,1,0,0,3,1,1,76.05,231.8,1,Price too high,0.8923240579258177,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4112-LUEIZ,0,0,0,10,1,1,89.5,863.1,1,Lack of self-service on Website,0.8922525103261664,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+9317-WZPGV,1,0,0,2,1,1,79.75,159.4,1,Extra data charges,0.8921066611908941,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Bank transfer (automatic)
+1768-ZAIFU,1,0,0,1,0,1,25.2,25.2,1,Competitor made better offer,0.8920709038977391,Female,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Electronic check
+8040-MNRTF,0,0,0,1,1,0,71.1,71.1,0,Customer hasn't churned,0.89204327956672,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+0511-JTEOY,0,0,0,1,1,0,71.1,71.1,1,Competitor made better offer,0.89204327956672,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+6101-IMRMM,0,0,0,6,1,0,94.5,575.45,1,Network reliability,0.8920399879831571,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Mailed check
+0968-GSIKN,0,0,0,1,1,1,70.8,70.8,1,Competitor made better offer,0.8920185101123879,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+1450-GALXR,0,0,0,10,1,1,98.5,1058.25,1,Attitude of service provider,0.8917975838432051,Female,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Electronic check
+0220-EBGCE,0,0,0,2,1,1,85.85,167.3,1,Competitor offered more data,0.8917038047553594,Male,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Electronic check
+8775-ERLNB,1,1,0,1,1,0,74.3,74.3,0,Customer hasn't churned,0.8914264294025915,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2024-BASKD,0,0,0,1,1,1,74.6,74.6,1,Competitor offered more data,0.8910096044279132,Female,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Mailed check
+1624-NALOJ,1,0,0,5,1,1,89.8,502.6,1,Moved,0.890936811478364,Male,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Electronic check
+7314-OXENN,0,0,0,2,1,1,82.0,184.65,1,Competitor offered more data,0.890277558475329,Male,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+2612-RANWT,0,0,0,12,1,1,100.15,1164.3,1,Price too high,0.8900812369033975,Female,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Bank transfer (automatic)
+6140-QNRQQ,0,0,0,1,1,1,71.55,71.55,1,Attitude of service provider,0.8899551924388329,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+9605-WGJVW,1,0,0,1,1,1,70.2,70.2,0,Customer hasn't churned,0.8899320298165955,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+3186-BAXNB,0,0,0,1,1,0,91.7,91.7,1,Attitude of service provider,0.8898652482196725,Female,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Electronic check
+3319-DWOEP,1,1,0,6,1,1,95.75,573.75,1,Competitor made better offer,0.8896997468019215,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+6979-ZNSFF,0,0,0,8,1,1,87.05,762.1,1,Price too high,0.8896895651076742,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+8042-JVNFH,0,0,0,1,1,1,71.35,71.35,1,Attitude of support person,0.889480079316661,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+9451-LPGOO,0,0,0,7,1,1,86.8,620.35,1,Network reliability,0.8894031341210811,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+5519-NPHVG,0,0,0,12,1,1,94.2,1046.1,1,Price too high,0.8889553426123136,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+4285-GYRQC,0,1,0,7,1,1,86.25,587.1,1,Attitude of support person,0.8885236154397521,Female,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+2929-ERCFZ,0,1,0,8,1,1,94.2,777.3,1,Competitor offered more data,0.8883134027501903,Female,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+5835-BEQEU,0,0,0,3,1,1,76.95,228.4,1,Don't know,0.8881118017185061,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8337-UPOAQ,1,1,0,10,1,1,89.8,914.3,1,Competitor made better offer,0.8881045572088979,Male,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Electronic check
+2642-DTVCO,1,0,0,9,1,1,85.05,746.5,1,Attitude of service provider,0.8880421140780022,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+8622-ZLFKO,0,1,0,6,1,1,90.75,512.25,0,Customer hasn't churned,0.8879560738651471,Female,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Electronic check
+3462-BJQQA,0,0,0,6,1,1,89.75,552.65,0,Customer hasn't churned,0.887951461565272,Female,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+5561-NWEVX,1,1,0,2,1,0,79.2,172.85,1,Price too high,0.8878687268643314,Female,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Electronic check
+2868-SNELZ,0,0,0,2,1,0,80.6,155.8,1,Product dissatisfaction,0.8876975740625663,Female,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Mailed check
+8357-EQXFO,0,0,0,7,1,1,95.35,660.9,1,Competitor made better offer,0.887697479100641,Female,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+0637-KVDLV,0,0,0,2,1,1,76.5,162.45,1,Don't know,0.8876123617389244,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+0519-XUZJU,0,0,0,1,1,0,70.75,70.75,1,Service dissatisfaction,0.8876070050569161,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+1981-INRFU,0,0,0,2,1,1,79.75,164.5,1,Don't know,0.8872467826172141,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+7548-SEPYI,0,0,0,5,1,1,96.25,512.45,1,Competitor made better offer,0.8871821481097336,Female,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+4228-ZGYUW,0,0,0,4,1,1,90.05,368.1,1,Competitor offered more data,0.8869406309992124,Male,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Electronic check
+3871-IKPYH,1,0,0,1,1,0,69.1,69.1,1,Moved,0.8868445863430812,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7074-IEVOJ,1,0,0,3,1,1,79.4,205.05,1,Product dissatisfaction,0.8868269094819332,Female,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+1389-CXMLU,1,0,0,3,1,0,91.05,289.1,1,Competitor made better offer,0.8867528640385969,Male,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Electronic check
+9734-YWGEX,0,0,0,9,1,0,98.3,923.5,1,Price too high,0.8867455297723269,Female,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Credit card (automatic)
+9878-TNQGW,0,0,0,2,1,1,80.95,171.15,1,Competitor made better offer,0.8866543974496858,Male,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9944-HKVVB,0,0,0,3,1,1,95.1,307.4,1,Competitor offered higher download speeds,0.8861620664498543,Female,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+6350-XFYGW,1,0,0,4,1,1,94.75,422.4,0,Customer hasn't churned,0.8861159478781573,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+4234-XTNEA,0,0,0,2,1,1,79.95,174.45,0,Customer hasn't churned,0.8860165054328348,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+9430-FRQOC,0,0,0,4,1,1,87.1,341.45,1,Competitor offered higher download speeds,0.8859350360610766,Female,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Mailed check
+2262-SLNVK,0,0,0,1,1,0,70.1,70.1,0,Customer hasn't churned,0.885723333423788,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8058-JMEQO,1,0,0,9,1,1,84.45,762.5,1,Network reliability,0.88543966506405,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9617-INGJY,0,0,0,1,1,1,70.6,70.6,0,Customer hasn't churned,0.8851603565814465,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+8086-OVPWV,0,0,0,2,1,1,80.2,181.1,1,Competitor offered higher download speeds,0.885092365820314,Male,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+5940-AHUHD,0,0,0,1,1,0,70.6,70.6,1,Lack of self-service on Website,0.8848837008996072,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+9134-CEQMF,1,1,0,7,1,1,89.5,676.7,1,Network reliability,0.8846602746944349,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+3803-KMQFW,0,1,1,1,1,0,20.55,20.55,1,Competitor offered more data,0.8846431631099497,Female,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Mailed check
+9965-YOKZB,1,0,0,9,1,1,83.85,790.15,1,Network reliability,0.8843904162127609,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9507-EXLTT,0,1,0,1,1,1,79.35,79.35,1,Attitude of support person,0.8843865732727109,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Bank transfer (automatic)
+0495-ZBNGW,1,1,0,5,1,1,79.9,343.95,1,Competitor offered more data,0.884341466004058,Male,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Bank transfer (automatic)
+4713-LZDRV,1,0,0,2,1,1,79.6,195.05,1,Long distance charges,0.8842429899770547,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+0325-XBFAC,0,0,0,8,1,1,94.7,740.3,1,Competitor offered more data,0.8842069625368402,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+4847-TAJYI,1,0,0,6,1,1,89.35,567.8,0,Customer hasn't churned,0.8839816749948679,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+0306-JAELE,0,0,0,5,1,1,96.1,453.4,1,Competitor had better devices,0.883835212668708,Male,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Electronic check
+5349-IECLD,0,0,0,2,1,0,94.95,178.1,1,Long distance charges,0.8837700255536381,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+0822-GAVAP,0,0,0,2,0,1,34.7,62.25,1,Competitor made better offer,0.88370977097413,Female,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,Electronic check
+7595-EUIVN,0,0,0,1,1,0,75.8,75.8,1,Network reliability,0.8833979754071677,Female,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Electronic check
+3519-ZKXGG,0,1,0,3,1,1,75.85,256.6,1,Competitor offered more data,0.8833516841259736,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+9889-TMAHG,1,0,0,8,1,0,100.3,832.35,1,Competitor had better devices,0.8833440734110616,Male,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Credit card (automatic)
+3296-SILRA,1,1,0,1,1,1,76.4,76.4,1,Attitude of support person,0.8831176292580776,Female,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Mailed check
+8258-GSTJK,1,0,0,3,1,1,77.0,237.75,1,Attitude of service provider,0.883059204554518,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1678-FYZOW,0,0,0,3,1,1,79.4,244.65,1,Competitor offered higher download speeds,0.8828546925300897,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+5186-SAMNZ,1,0,0,1,1,1,69.5,69.5,1,Price too high,0.8827750310882759,Male,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Bank transfer (automatic)
+6210-KBBPI,1,0,0,9,1,1,99.45,919.4,1,Competitor had better devices,0.8827733418682082,Male,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Credit card (automatic)
+0772-GYEQQ,0,0,0,3,1,1,88.35,262.05,1,Competitor offered more data,0.8827512164927198,Male,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Mailed check
+7563-BIUPC,0,0,0,5,1,1,80.6,415.55,1,Network reliability,0.8826904553604884,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+7903-CMPEY,1,1,0,1,1,1,80.3,80.3,1,Competitor had better devices,0.8826641079160423,Male,Yes,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Electronic check
+5747-PMBSQ,1,1,0,10,1,1,92.5,934.1,1,Lack of affordable download/upload speed,0.8826571308527507,Male,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Mailed check
+7952-OBOYL,0,0,0,3,1,1,89.85,244.45,0,Customer hasn't churned,0.8825892565584189,Male,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Mailed check
+5032-MIYKT,0,0,0,1,1,1,70.7,70.7,0,Customer hasn't churned,0.8825851001334086,Female,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+5229-PRWKT,0,0,0,8,1,1,86.55,649.65,1,Attitude of service provider,0.8822362583871032,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+2691-NZETQ,0,0,0,9,1,1,85.35,758.6,1,Competitor offered higher download speeds,0.8817629082745613,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+1618-CFHME,0,0,0,2,1,1,75.9,143.35,1,Don't know,0.8814993585166904,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+2565-JSLRY,0,0,0,1,1,1,24.05,24.05,1,Price too high,0.88149786282221,Male,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Mailed check
+2013-SGDXK,0,0,0,1,1,0,84.3,84.3,1,Competitor offered more data,0.8814212702995046,Female,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+9837-BMCLM,0,0,0,3,1,1,78.5,242.05,1,Long distance charges,0.8812169950060725,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+0195-IESCP,0,1,0,10,1,1,85.25,855.3,1,Competitor offered more data,0.8810816854287405,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+6328-ZPBGN,1,0,0,11,1,1,95.15,997.65,1,Extra data charges,0.8810357959744572,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Bank transfer (automatic)
+2737-WFVYW,0,0,0,2,0,1,45.25,85.5,1,Product dissatisfaction,0.8805975200091654,Female,No phone service,DSL,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+2645-QTLMB,0,0,0,7,1,1,94.25,669.0,1,Network reliability,0.8801565121375038,Male,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+2612-RRIDN,0,0,0,4,1,1,81.0,340.85,1,Limited range of services,0.880049286581455,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+4529-CKBCL,0,0,0,2,1,1,80.2,146.05,1,Attitude of service provider,0.8800399591550335,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+7209-JCUDS,0,0,0,10,1,1,94.9,1048.85,1,Competitor offered higher download speeds,0.8799405894170973,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+8382-SHQEH,0,1,0,8,1,1,84.9,764.95,1,Long distance charges,0.879914330341554,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9689-PTNPG,0,0,0,2,1,1,80.25,144.55,1,Competitor had better devices,0.8798824770900999,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+2754-SDJRD,1,0,0,8,1,1,100.15,908.55,0,Customer hasn't churned,0.8798755912252082,Female,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Credit card (automatic)
+7479-NITWS,0,0,0,7,1,1,89.35,631.85,1,Price too high,0.8796386721921045,Male,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Credit card (automatic)
+4587-VVTOX,0,1,0,6,1,1,105.3,545.2,1,Competitor offered more data,0.8795450982269867,Female,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Electronic check
+6910-HADCM,0,0,0,1,1,0,76.35,76.35,1,Attitude of support person,0.8794488120087287,Female,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Electronic check
+8752-STIVR,0,0,0,4,1,1,79.0,303.15,1,Limited range of services,0.8794356131103446,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+7234-FECYN,1,0,0,8,1,0,101.35,780.5,1,Attitude of support person,0.8793932711594046,Female,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+3398-FSHON,1,0,0,12,1,1,91.3,1094.5,1,Competitor offered more data,0.8793684829776118,Female,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+5956-VKDTT,1,1,0,5,1,1,74.35,334.8,1,Product dissatisfaction,0.879329647591247,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+5570-PTWEH,0,1,0,3,1,1,75.15,216.75,1,Attitude of support person,0.8793157928494232,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Credit card (automatic)
+5445-UTODQ,0,1,0,7,1,1,81.1,576.65,1,Don't know,0.8791744352184816,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+2952-QAYZF,0,0,0,5,1,1,85.3,424.15,1,Competitor offered more data,0.8789894599975661,Male,Yes,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Electronic check
+6060-DRTNL,1,0,0,5,1,1,84.85,415.55,1,Attitude of service provider,0.8788111593077883,Female,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Mailed check
+6424-ELEYH,0,1,0,3,1,1,74.75,229.5,1,Attitude of service provider,0.8786455029943506,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Credit card (automatic)
+8183-ONMXC,0,0,0,2,1,0,80.75,159.45,1,Attitude of support person,0.8783893493866242,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+1010-DIAUQ,0,0,0,5,1,0,96.5,492.55,1,Price too high,0.8777786691181013,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Bank transfer (automatic)
+4439-JMPMT,0,1,0,5,1,1,85.75,470.95,1,Attitude of support person,0.8775658609493016,Female,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Electronic check
+4581-SSPWD,0,0,0,3,1,1,75.8,246.3,1,Attitude of service provider,0.8773877095362437,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+4115-NZRKS,1,0,0,7,1,1,89.15,574.35,0,Customer hasn't churned,0.8772095958742164,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+2344-JMOGN,0,1,0,9,1,1,94.85,890.6,1,Don't know,0.8772010127142806,Male,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Mailed check
+2959-MJHIC,0,1,0,4,1,1,80.35,307.4,1,Product dissatisfaction,0.8771516840818463,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+7181-BQYBV,0,1,0,1,1,1,102.45,102.45,1,Attitude of service provider,0.876961951362363,Female,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+4145-UQXUQ,1,0,0,8,1,1,92.1,729.95,1,Competitor offered more data,0.8768717969974328,Female,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+1184-PJVDB,0,1,0,10,1,1,79.95,857.2,1,Competitor offered more data,0.8768639847179668,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+2215-ZAFGX,0,0,0,9,1,1,85.5,791.7,0,Customer hasn't churned,0.8767568564711238,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+3320-VEOYC,1,0,0,14,1,1,95.6,1273.3,0,Customer hasn't churned,0.8767557887537815,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+9334-GWGOW,1,1,0,7,1,1,74.85,485.25,0,Customer hasn't churned,0.8766381010267226,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+5564-NEMQO,1,0,0,1,1,1,75.3,75.3,1,Network reliability,0.8764622055531415,Female,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Bank transfer (automatic)
+2951-QOQTK,0,0,0,4,1,0,80.8,332.45,1,Competitor offered higher download speeds,0.8759287707243617,Male,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Credit card (automatic)
+7638-QVMVY,0,0,0,7,1,1,79.0,522.95,1,Attitude of support person,0.8758282427333671,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+5378-IKEEG,0,0,0,1,0,1,35.75,35.75,1,Price too high,0.8757238606044794,Female,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,Electronic check
+5949-XIKAE,0,1,0,8,1,1,83.55,680.05,1,Product dissatisfaction,0.8754111470470426,Female,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+5569-KGJHX,0,1,0,9,1,1,85.35,754.65,1,Service dissatisfaction,0.8752725689451399,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Bank transfer (automatic)
+4636-QRJKY,0,1,0,6,1,1,80.5,502.85,1,Price too high,0.875261446545451,Female,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Electronic check
+2180-DXNEG,0,0,0,12,1,1,96.0,1062.1,1,Product dissatisfaction,0.8750882522935055,Female,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+2516-VQRRV,1,0,0,2,1,1,75.45,158.4,1,Long distance charges,0.8749846990380231,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+6437-UKHMV,0,0,0,7,1,1,79.7,586.05,1,Attitude of support person,0.874897112068245,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+0329-GTIAJ,0,0,0,3,1,1,97.9,315.3,1,Price too high,0.8747189110387441,Female,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Electronic check
+6161-UUUTA,1,0,0,3,1,1,79.9,260.9,1,Price too high,0.8746265834463542,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+0880-TKATG,0,1,0,4,1,0,101.15,385.9,1,Competitor had better devices,0.8743109763456577,Male,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+0137-OCGAB,0,0,0,1,1,1,80.2,80.2,1,Lack of affordable download/upload speed,0.8742760910896492,Female,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Mailed check
+8808-ELEHO,1,0,0,8,1,1,81.25,585.95,1,Price too high,0.874271785205647,Male,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Electronic check
+8087-LGYHQ,0,0,0,9,1,1,94.05,811.65,0,Customer hasn't churned,0.8741007200176889,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Electronic check
+2379-ENZGV,0,0,0,6,1,1,84.85,523.5,1,Competitor made better offer,0.8740384036111213,Male,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+0375-HVGXO,0,0,0,1,0,1,34.7,34.7,1,Don't know,0.8739738606044792,Female,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,Electronic check
+9231-ZJYAM,1,0,0,4,1,1,78.85,292.8,1,Moved,0.8738152700948869,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+5923-GXUOC,0,0,0,10,1,1,104.4,1081.45,1,Competitor made better offer,0.8737884339576404,Male,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Electronic check
+1195-OIYEJ,0,0,0,13,1,1,91.1,1135.7,1,Attitude of support person,0.8736733644263281,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+6357-JJPQT,0,0,0,3,1,1,80.5,232.35,0,Customer hasn't churned,0.873517908929959,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+3606-TWKGI,1,0,0,13,1,1,106.9,1364.3,1,Extra data charges,0.8732228654497721,Male,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Electronic check
+7341-LXCAF,0,1,0,4,1,1,74.65,301.4,1,Product dissatisfaction,0.8731369749546652,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7235-NXZCP,1,0,0,2,1,1,74.85,156.4,1,Competitor made better offer,0.873112995158375,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+6856-RAURS,0,0,0,2,1,1,74.9,136.05,0,Customer hasn't churned,0.8731122857139462,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Mailed check
+3834-XUIFC,0,0,0,7,1,1,85.2,602.55,1,Lack of self-service on Website,0.8730968109192281,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Mailed check
+4290-BSXUX,0,1,0,3,1,1,79.65,251.75,1,Competitor offered more data,0.8730382133991096,Male,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Bank transfer (automatic)
+4086-YQSNZ,1,1,0,3,1,1,80.4,224.05,1,Attitude of service provider,0.8728317099580323,Female,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+3138-BKYAV,0,0,0,6,1,1,85.35,489.45,1,Attitude of service provider,0.8727410718778237,Male,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+0187-QSXOE,1,1,0,7,1,1,89.0,605.45,0,Customer hasn't churned,0.8725198862167958,Male,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+6615-NGGZJ,0,0,0,14,1,1,100.55,1415.55,1,Service dissatisfaction,0.8724589631845814,Male,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+6015-VVHHE,1,0,0,5,1,1,83.15,446.05,1,Service dissatisfaction,0.872405625496028,Female,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Credit card (automatic)
+7394-FKDNK,0,1,0,9,1,0,89.45,853.1,1,Network reliability,0.8722547500669002,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+2737-YNGYW,0,0,0,2,1,0,80.55,184.1,1,Attitude of support person,0.8720509916029056,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9514-JDSKI,1,1,0,1,0,0,40.2,40.2,1,Limited range of services,0.8716959008663481,Male,No phone service,DSL,No,Yes,No,No,Yes,No,Month-to-month,Electronic check
+6086-ESGRL,0,0,0,1,1,0,80.15,80.15,1,Attitude of support person,0.8711414895030432,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Credit card (automatic)
+3793-MMFUH,1,0,0,13,1,1,95.05,1290.0,1,Competitor made better offer,0.8710703370516165,Female,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+2077-MPJQO,1,1,0,7,1,1,75.4,533.05,0,Customer hasn't churned,0.871040987825667,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8185-UPYBR,0,1,0,6,1,1,75.5,438.0,1,Product dissatisfaction,0.8707830672414599,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+1320-HTRDR,0,0,0,3,1,1,75.5,220.6,1,Attitude of service provider,0.8705680785451821,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8510-AWCXC,1,0,0,13,1,1,100.8,1308.1,1,Attitude of support person,0.8704422620379327,Female,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Electronic check
+8443-ZRDBZ,0,0,0,4,1,1,76.05,318.9,1,Long distance charges,0.870036266430293,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+8931-GJJIQ,0,0,0,9,1,1,83.3,803.3,1,Lack of self-service on Website,0.8697090189462956,Female,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+1400-MMYXY,1,1,0,3,1,1,105.9,334.65,1,Attitude of service provider,0.8694942807370523,Male,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Electronic check
+4090-KPJIP,0,0,0,3,1,1,74.95,212.4,0,Customer hasn't churned,0.869489609126804,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+3621-CEOVK,1,1,0,14,1,1,100.2,1369.8,1,Service dissatisfaction,0.8689542543459824,Female,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Electronic check
+1731-TVIUK,0,0,0,4,1,1,93.5,362.2,1,Limited range of services,0.8686466333402919,Female,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Electronic check
+9436-ZBZCT,0,0,0,14,1,1,89.95,1178.4,1,Attitude of support person,0.868594721762118,Male,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Electronic check
+7932-WPTDS,1,1,0,1,0,1,24.8,24.8,1,Product dissatisfaction,0.867905026415514,Female,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Electronic check
+9306-CPCBC,0,0,0,3,1,1,74.25,210.3,1,Competitor made better offer,0.8678727317378008,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+7613-LLQFO,0,0,0,12,1,1,84.45,1059.55,1,Limited range of services,0.8678220414959061,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+4445-ZJNMU,0,0,0,9,1,1,99.3,918.75,0,Customer hasn't churned,0.8677829133865123,Male,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Credit card (automatic)
+2254-DLXRI,0,0,0,1,1,1,79.15,79.15,0,Customer hasn't churned,0.8671227478120782,Female,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Mailed check
+9221-OTIVJ,1,0,0,14,1,1,104.85,1531.4,1,Product dissatisfaction,0.866770538736465,Female,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Electronic check
+1342-JPNKI,0,0,0,10,1,1,86.05,834.1,1,Don't know,0.866363903303936,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Bank transfer (automatic)
+9850-OWRHQ,0,1,0,3,1,1,74.1,228.0,1,Lack of self-service on Website,0.8662683461447631,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Credit card (automatic)
+5712-PTIWW,0,0,0,2,1,1,79.85,152.45,1,Service dissatisfaction,0.8656706497611834,Male,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Electronic check
+9330-IJWIO,0,0,0,13,1,1,100.35,1358.85,1,Price too high,0.8655059221840429,Female,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Electronic check
+0722-TROQR,1,0,0,4,1,1,74.9,321.75,1,Lack of affordable download/upload speed,0.8654743740799938,Female,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+6229-LSCKB,1,0,0,6,1,1,79.7,497.6,0,Customer hasn't churned,0.8654165830892486,Male,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+0107-WESLM,0,0,0,1,1,1,19.85,19.85,1,Attitude of support person,0.8652248813509332,Male,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Electronic check
+5868-YWPDW,1,1,0,6,1,1,84.2,519.15,1,Limited range of services,0.8651613726050396,Male,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Electronic check
+2754-VDLTR,0,0,0,10,1,0,95.2,930.4,1,Competitor offered more data,0.8650506567691839,Male,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+4210-QFJMF,0,0,0,4,1,1,79.15,317.25,1,Network reliability,0.8647163874783584,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+9957-YODKZ,1,1,0,6,1,1,80.8,457.1,0,Customer hasn't churned,0.8646309343228702,Male,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Electronic check
+8844-TONUD,0,1,0,13,1,1,96.65,1162.85,1,Attitude of service provider,0.8642873898028101,Male,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Mailed check
+0345-HKJVM,0,0,0,6,1,0,89.3,577.6,1,Don't know,0.8642726663494018,Female,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Electronic check
+7508-MYBOG,0,1,0,14,1,1,86.1,1235.55,1,Extra data charges,0.864170364735593,Male,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Electronic check
+9741-YLNTD,0,0,0,6,1,1,87.95,522.35,0,Customer hasn't churned,0.8641617856722322,Male,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Bank transfer (automatic)
+2369-UAPKZ,0,0,0,5,1,0,104.1,541.9,1,Moved,0.8640887640652829,Male,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Mailed check
+8083-YTZES,0,0,0,4,1,1,74.35,265.35,1,Attitude of support person,0.8638243424965576,Male,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Electronic check
+5685-IIXLY,0,1,0,5,1,1,83.6,404.2,1,Competitor offered higher download speeds,0.8634154088431896,Female,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Electronic check
+6941-PMGEP,0,0,0,5,1,1,80.0,412.5,1,Competitor made better offer,0.863043746300536,Female,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
+7218-HKQFK,0,1,0,2,1,1,94.2,167.5,1,Don't know,0.8629142675224567,Male,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Electronic check
+8263-JQAIK,1,0,0,2,0,1,24.45,47.5,1,Competitor offered more data,0.862512537716476,Male,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Mailed check
+0235-KGSLC,0,0,0,1,1,1,85.55,85.55,1,Moved,0.8620522973584867,Female,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Credit card (automatic)
+3247-ZVOUO,1,1,0,10,1,0,85.55,851.75,1,Lack of self-service on Website,0.8618749093466608,Male,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Electronic check
